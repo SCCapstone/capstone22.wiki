@@ -1,0 +1,1 @@
+This page will be dedicated to decisions made on the application implementation.

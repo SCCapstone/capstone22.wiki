@@ -1,4 +1,4 @@
-Pending Design Selection and implementation:
+Pending Design Selection and implementation, subject to change:
 
 1. File Encryption Application
 2. Barista Coffee Application 

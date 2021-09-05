@@ -47,5 +47,8 @@ Week of 9/12/2021
 
 
 
+***
+
 Week of 9/5/2021
+
 For this week I have reviewed a package called Live Share through Visual Studio Code. This package will allow myself to share code live with my peers. I have also created the the pages for Project Description and Team Organization. Lastly, for the milestone I have created a set schedule for work and review times from the information provided by my peers. This schedule I have pushed through the elected channel of communication. This schedule is subject to change upon notice and will allow me to ensure efficient collaboration from the team at designated work times.  

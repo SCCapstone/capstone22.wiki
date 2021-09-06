@@ -25,3 +25,4 @@
  **Week of 9/12/2021**
 
  **Week of 9/5/2021**
+   - This week we contacted each other over discord and got everyones information and created a weekly schedule to meet and work together. 

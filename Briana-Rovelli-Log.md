@@ -1,0 +1,28 @@
+**Week of 11/28/2021**
+
+ **Week of 11/21/2021**
+
+ **Week of 11/14/2021**
+
+ **Week of 11/7/2021**
+
+------------------------
+ **Week of 10/31/2021**
+
+ **Week of 10/24/2021**
+
+ **Week of 10/17/2021**
+
+ **Week of 10/10/2021**
+
+ **Week of 10/3/2021**
+
+------------------------
+ **Week of 9/26/2021**
+
+ **Week of 9/19/2021**
+
+ **Week of 9/12/2021**
+
+ **Week of 9/5/2021**
+- Started Progress Blog. The team has decided to meet tomorrow 9/6 to first meet as a group and discuss future progress. We have already all traded contact information and a discord server to communicate in. Repo has been set up.

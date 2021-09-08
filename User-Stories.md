@@ -15,7 +15,7 @@ Are the 3 personas different? do they belong to different groups of users of you
 
 
 User Stories:
-1.
+1. 
 2.
 3.
 4.
@@ -24,7 +24,6 @@ User Stories:
 7.
 8.
 9.
-
 
 User ex.
 Are there at least 9 user stories?

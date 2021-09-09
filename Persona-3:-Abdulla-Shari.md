@@ -1,1 +1,1 @@
-Pending discussion 
+![](https://github.com/SCCapstone/capstone22/blob/main/istockphoto-470685204-612x612.jpg)Pending discussion 

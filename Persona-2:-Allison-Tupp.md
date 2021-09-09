@@ -1,1 +1,1 @@
-Pending Discussion 
+![](https://github.com/SCCapstone/capstone22/blob/main/depositphotos_30761483-stock-photo-beautiful-elderly-lady-with-a.jpg)Pending Discussion 

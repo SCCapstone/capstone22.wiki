@@ -1,1 +1,1 @@
-Pending discussion 
+![](https://github.com/SCCapstone/capstone22/blob/main/depositphotos_65699901-stock-photo-black-man-keeping-arms-crossed.jpg)Pending discussion 

@@ -35,7 +35,7 @@ Is some important functionality missing from the user stories?
 The Student Barista
 
 User story 1:
-> TEST
+
 User story 2:
 
 User story 3:

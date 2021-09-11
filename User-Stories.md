@@ -36,7 +36,7 @@ The Student Barista
 
 **User story 1:**
 
-     As a student barista, Emma Church has been wanting a new feature in the barista app to help avoid potential conflict with customers over inventory issues. One of the most frustrating things for Emma is when she has a customer send in a custom mobile order over the app, only for the customer to find out they were out of one or more of the ingredients that is required for their drink. This can cause a huge problem over time as customers may get discouraged from ordering online again, not to mention, Emma usually has to either refund the customer which is not an easy task over the mobile ordering system.
+As a student barista, Emma Church has been wanting a new feature in the barista app to help avoid potential conflict with customers over inventory issues. One of the most frustrating things for Emma is when she has a customer send in a custom mobile order over the app, only for the customer to find out they were out of one or more of the ingredients that is required for their drink. This can cause a huge problem over time as customers may get discouraged from ordering online again, not to mention, Emma usually has to either refund the customer which is not an easy task over the mobile ordering system.
 User story 2:
 
 User story 3:

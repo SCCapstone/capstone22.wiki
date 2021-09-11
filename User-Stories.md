@@ -1,5 +1,5 @@
 Personas:
-#1.
+#1. Emma Church
 #2.
 #3.
 
@@ -15,9 +15,9 @@ Are the 3 personas different? do they belong to different groups of users of you
 
 
 User Stories:
-1. 
-2.
-3.
+1. Emma Church - Chris
+2. Emma Church - Chris
+3. Emma Church - Chris
 4.
 5.
 6.
@@ -29,3 +29,10 @@ User ex.
 Are there at least 9 user stories?
 Do they reflect important part of the app's functionality?
 Is some important functionality missing from the user stories?
+
+---------------------------
+## Emma Church:
+Student Barista
+User story 1:
+User story 2:
+User story 3:

@@ -31,8 +31,8 @@ Do they reflect important part of the app's functionality?
 Is some important functionality missing from the user stories?
 
 ---------------------------
-## Emma Church, The Student Barista
-
+## Emma Church
+The Student Barista
 
 User story 1:
 

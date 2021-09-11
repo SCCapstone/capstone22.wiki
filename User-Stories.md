@@ -38,7 +38,10 @@ The Student Barista
 
 As a student barista, Emma Church has been wanting a new feature in the barista app to help avoid potential conflict with customers over inventory issues. One of the most frustrating things for Emma is when she has a customer send in a custom mobile order over the app, only for the customer to find out they were out of one or more of the ingredients that is required for their drink. This can cause a huge problem over time as customers may get discouraged from ordering online again, not to mention, Emma usually has to either refund the customer, or make a different drink that the customer may not have wanted.
 
-User story 2:
+**User story 2:**
 
-User story 3:
+As a student barista, Emma Church has been wanting a new feature in the barista app to help avoid potential conflict with customers over their expected wait times on their orders. There are several factors that go into a customers expected wait time, such as the number of employees working at the time, the number of other mobile orders ahead of them, and the type of drinks they are ordering. Emma has already ran into several customer complaints based off the wait times because when customers typically order, they have no idea how long the wait will be.
 
+**User story 3:**
+
+As a student barista, Emma Church has been wanting a new feature in the barista app to help customers who are new to their store to understand the menu items. As you could imagine, over time Emma spends a lot of valuable time having to explain to customers what an item on the menu is. However, if a feature in the app were to have a clear description of each drink, perhaps the customers would spend less time asking questions to Emma if they are able to find the answers on the app. Another issue that Emma runs into is when a returning customer forget what they ordered on their last visit because they would like to order that same drink again. Rather than Emma having to look up the transaction from the customers debit card (assuming they paid with card), Emma would like a feature on the app that would display the customers previous orders so they can have that information in hand for their next visit.

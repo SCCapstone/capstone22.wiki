@@ -32,7 +32,12 @@ Is some important functionality missing from the user stories?
 
 ---------------------------
 ## Emma Church:
+
 Student Barista
+
 User story 1:
+
 User story 2:
+
 User story 3:
+

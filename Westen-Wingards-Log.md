@@ -24,7 +24,7 @@
 
  **Week of 9/12/2021**
 
-   - This week I created the persona for Jon Kenneth and made some edits to the user stories. 
+   - This week I created the persona #1 for Jon Kenneth pursuing Business management degree while he works part time at the coffee shop. I also made some edits to the user stories. 
 
 
  **Week of 9/5/2021**

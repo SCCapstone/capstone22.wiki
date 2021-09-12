@@ -61,3 +61,19 @@ As a
 **User story 3:**
 
 As a 
+
+---------------------------
+## Jon Kenneth
+The Pending Guy
+
+**User story 1:**
+
+As a 
+
+**User story 2:**
+
+As a 
+
+**User story 3:**
+
+As a 

@@ -1,6 +1,6 @@
 Personas:
 #1. Emma Church
-#2.
+#2. Joe Kenneth, Westen Wingard
 #3.
 
 Persona ex.

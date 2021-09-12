@@ -7,7 +7,7 @@ About:
 * Education: College Student, pursuing a Business Management Degree.
 * Income: $10/hr, part-time
 
-Jon is a part-time barista who spent a lot of his time with his school work at the coffee shop. One day he saw they were looking for a part-time worker who could work flexible hours and so took it. As a new barista he is still learning all the different drink combinations and just getting to know all his co-workers. He enjoys working very early shifts so he can prioritize his school work during the day. Jon doesn't really care about the pay or hours, he just does it to have a steady guaranteed income while he's finishing up with his degree. Jon hopes to become closer to his co-workers in order to have his day flow easier while at work.
+Jon is a part-time barista who spent a lot of his time with his schoolwork at the coffee shop. One day he saw they were looking for a part-time worker who could work flexible hours and so took it. As a new barista, he is still learning all the different drink combinations and just getting to know all his co-workers. He enjoys working very early shifts so he can prioritize his schoolwork during the day. Jon doesn't really care about the pay or hours, he just does it to have a steady guaranteed income while he's finishing up with his degree. Jon hopes to become closer to his co-workers in order to have his day flow easier while at work.
 
 Needs/Goals:
 

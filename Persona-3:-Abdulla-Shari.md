@@ -6,7 +6,9 @@ Abdulla Shari, entrepreneur
 About:
 
 Age: 28
+
 Occupation: Business Sales and Exports
+
 Education: MA in Economics
 
 Income: $15,000/per contract

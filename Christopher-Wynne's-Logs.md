@@ -25,7 +25,7 @@
 
  **Week of 9/12/2021**
 
-This week I have created 3 user stories for Emma Church, the student barista. I have also made a few very minor corrections to Brianna's persona that she created - Emma Church. I also got together with my group so we could discuss what steps we needed to take this week to move forward and we successfully did that.
+This week I have created 3 user stories for Emma Church, the student barista, and 1 user story for Abdulla Shari. I have also made a few very minor corrections to Brianna's persona that she created - Emma Church. I also got together with my group so we could discuss what steps we needed to take this week to move forward and we successfully did that.
 
  **Week of 9/5/2021**
 

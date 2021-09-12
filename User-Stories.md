@@ -20,7 +20,7 @@ User Stories:
 3. Emma Church - Chris
 4. Abdulla Shari - Chris
 5. Abdulla Shari - Haoran Yin(Ian)
-6.
+6. Abdulla Shari - Haoran Yin(Ian)
 7.
 8.
 9.
@@ -60,7 +60,7 @@ As a customer and entrepreneur, Abdulla has always wanted a way of ordering his 
 
 **User story 3:**
 
-As a 
+As a customer and entrepreneur, Abdulla has been waiting for another feature in the barista app that can give him an update when his order is ready. Abdulla loving ordering ahead to save time however, it is hard to tell when the order will be ready for him to pickup. He places orders remotely for the purpose of saving time so when he gets to the coffee shop the order is not ready, it's frustrating. As a busy business man, Abdulla wish for a feature that will give him a heads up when the order is ready for pick up.
 
 ---------------------------
 ## Jon Kenneth

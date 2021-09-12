@@ -56,7 +56,7 @@ As a customer and entrepreneur, Abdulla has been awaiting for a new feature in t
 
 **User story 2:**
 
-As a 
+As a customer and entrepreneur, Abdulla has always wanted a way of ordering his drinks with a tap instead of call the coffee shop or go there order in person and wait for it to be done. Even though Abdulla loves drinking coffee, he is always busy and cannot bare the time it takes to wait in line and wait for it to be ready. He really hopes that there is a feature that allows him to order when he is working and let him pick it up when he is free.
 
 **User story 3:**
 

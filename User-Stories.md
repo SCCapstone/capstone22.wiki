@@ -19,7 +19,7 @@ User Stories:
 2. Emma Church - Chris
 3. Emma Church - Chris
 4. Abdulla Shari - Chris
-5.
+5. Abdulla Shari - Haoran Yin(Ian)
 6.
 7.
 8.

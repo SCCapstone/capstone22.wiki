@@ -1,4 +1,6 @@
 ![](https://github.com/SCCapstone/capstone22/blob/main/istockphoto-470685204-612x612.jpg)
+
+
 Abdulla Shari, entrepreneur 
 
 About:

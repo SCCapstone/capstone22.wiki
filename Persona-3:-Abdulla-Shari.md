@@ -18,8 +18,11 @@ Mr. Abdulla is a working professional is business sales and exports. Mr. Abdulla
 Needs/Goals:
 
 A convenient and efficient way to order drinks when he is working. 
+
 Secure and convenient way to place payment through his mobile wallet. 
+
 Real time updates when his order is being made and completed.
+
 A option to allow his previous orders to be saved when he wants to get his usual. 
 
 

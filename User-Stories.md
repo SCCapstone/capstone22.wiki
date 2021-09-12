@@ -48,11 +48,11 @@ As a student barista, Emma Church has been wanting a new feature in the barista 
 
 ---------------------------
 ## Abdulla Shari
-The Entreprenuer
+The Entrepreneur
 
 **User story 1:**
 
-As a 
+As a customer and entrepreneur, Abdulla has been awaiting for a new feature in the barista app that will help him discover a new range of menu items, such as seasonal drinks. Lately, Abdulla has been ordering the same drink on repeat, which was a cold iced coffee for the summer time heat. However, now Abdulla is entering the seasonal autumn period and he no longer wants to order the same cold drink, but he doesn't know what else to try. Unfortunately, Abdulla is not a coffee drinking expert and wishes that a feature would allow him to discover new and seasonal drinks so that he may be able to modify them and try something new to his liking.  
 
 **User story 2:**
 

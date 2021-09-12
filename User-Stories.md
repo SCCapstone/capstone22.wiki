@@ -18,7 +18,7 @@ User Stories:
 1. Emma Church - Chris
 2. Emma Church - Chris
 3. Emma Church - Chris
-4.
+4. Abdulla Shari - Chris
 5.
 6.
 7.
@@ -45,3 +45,19 @@ As a student barista, Emma Church has been wanting a new feature in the barista 
 **User story 3:**
 
 As a student barista, Emma Church has been wanting a new feature in the barista app to help customers who are new to their store to understand the menu items. As you could imagine, over time Emma spends a lot of valuable time having to explain to customers what an item on the menu is. However, if a feature in the app were to have a clear description of each drink, perhaps the customers would spend less time asking questions to Emma if they are able to find the answers on the app. Another issue that Emma runs into is when a returning customer forget what they ordered on their last visit because they would like to order that same drink again. Rather than Emma having to look up the transaction from the customers debit card (assuming they paid with card), Emma would like a feature on the app that would display the customers previous orders so they can have that information in hand for their next visit.
+
+---------------------------
+## Abdulla Shari
+The Entreprenuer
+
+**User story 1:**
+
+As a 
+
+**User story 2:**
+
+As a 
+
+**User story 3:**
+
+As a 

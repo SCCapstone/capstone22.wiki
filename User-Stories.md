@@ -72,8 +72,8 @@ As a student barista, Jon sees a lot of his fellow peers enjoy the coffee in the
 
 **User story 2:**
 
-As a 
+As a student barista, Jon knows that sometimes the coffee shop will offer some seasonal limited drinks. Jon always wants his customers to try the new drink and give some feedback, but usually customers are not aware of such drinks. Jon wishes that there is a feature that will give notifications to customers when a new kind of drink is available. Also, when they order they can see the new drinks.
 
 **User story 3:**
 
-As a 
+As a student barista, Jon sometimes sees that people that are in a rush waiting impatiently at the shop. Also, people have been complaining about the lack of pre-order and pickup option. Therefore, Jon wishes there is a pre-order system that allow people to order ahead and pickup when it's ready to avoid the wait. It is also better for Jon because people can clearly state the customization they want for the drink, and he can do so accordingly without missing information when taking order.

@@ -1,7 +1,7 @@
 Personas:
 #1. Emma Church
-#2. Joe Kenneth, Westen Wingard
-#3.
+#2. Abdulla Shari
+#3. Joe Kenneth, Westen Wingard
 
 Persona ex.
 Are there 3 Personas?
@@ -21,9 +21,9 @@ User Stories:
 4. Abdulla Shari - Chris
 5. Abdulla Shari - Haoran Yin(Ian)
 6. Abdulla Shari - Haoran Yin(Ian)
-7.
-8.
-9.
+7. Jon Kenneth - Haoran Yin(Ian)
+8. Jon Kenneth - Haoran Yin(Ian)
+9. Jon Kenneth - Haoran Yin(Ian)
 
 User ex.
 Are there at least 9 user stories?

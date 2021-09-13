@@ -11,6 +11,8 @@ Jon is a part-time barista who spent a lot of his time with his schoolwork at th
 
 Needs/Goals:
 
-* A easy working mobile order app that lets the customer put in their order in no time so they can be in and out when they're in a rush.
-* A mode where you can put in your order and make it repetitive in the mornings so the workers can make sure to have the drinks ready at a set time.
-* I need a rewards system that will let you gain points on orders and overtime you can use your points to pay for a future order
+* The ability to have multiple items in the cart.
+* A way to schedule time pickup so the customer can order before getting there.
+* A rewards system that will let you gain points on orders and overtime you can use your points to pay for a future order.
+* Advertisement of a seasonal drink throughout the year.
+* Being able to add gift cards to your wallet to pay for your orders.

@@ -23,6 +23,7 @@
  **Week of 9/19/2021**
 
  **Week of 9/12/2021**
+- Created the entire Persona for Emma Church and assisted others in the creation of the User Stories. We also all met in a call to discuss future plans and what our application will entail. 
 
  **Week of 9/5/2021**
 - Started Progress Blog. The team has decided to meet tomorrow 9/6 to first meet as a group and discuss future progress. We have already all traded contact information and a discord server to communicate in. Repo has been set up.

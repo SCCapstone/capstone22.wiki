@@ -64,11 +64,11 @@ As a customer and entrepreneur, Abdulla has been waiting for another feature in 
 
 ---------------------------
 ## Jon Kenneth
-The Pending Guy
+The Student Barista
 
 **User story 1:**
 
-As a 
+As a student barista, Jon sees a lot of his fellow peers enjoy the coffee in the shop. However, there is no reward system for his fellow peers. Jon wishes there is a reward system that can record all the purchases customers made and give reward as they reach a certain level. He will happily introduce the system to all his customers and save them some money as well as keeping them as loyal customers.
 
 **User story 2:**
 

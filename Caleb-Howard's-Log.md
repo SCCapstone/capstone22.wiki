@@ -43,7 +43,6 @@ Week of 9/26/2021
 
 Week of 9/19/2021
 
-For this week I have created the wiki templates for the personas. I have also updated the project description, created a readMe with the stock images to upload to the personas. As well as created the persona Abdulla Shari and checked in with my team to ensure all milestones are completed for this week. 
 
 
 ***
@@ -51,7 +50,9 @@ For this week I have created the wiki templates for the personas. I have also up
 
 Week of 9/12/2021
 
-Created the all the Milestones, closed the first two weeks and closed the opened issue.
+
+For this week I have created the wiki templates for the personas. Created the all the Milestones, closed the first three weeks milestones and closed the opened issue. I have also updated the project description, created a readMe with the stock images to upload to the personas. As well as created the persona Abdulla Shari and checked in with my team to ensure all milestones are completed for this week. 
+
 
 
 ***

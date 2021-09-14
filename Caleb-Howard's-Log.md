@@ -51,7 +51,7 @@ For this week I have created the wiki templates for the personas. I have also up
 
 Week of 9/12/2021
 
-Created the all the Milestones and closed the issue.
+Created the all the Milestones, closed the first two weeks and closed the opened issue.
 
 
 ***

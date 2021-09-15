@@ -61,8 +61,7 @@ Week of 9/26/2021
 
 Week of 9/19/2021
 
-For this week I have reviewed a few applications that provide a service similar to our application design and noted the different users stories to help implement ways to avoid these situations when designing and developing . I have also closed the milestone for this week and reviewed for any open issues.  
-
+For this week I have reviewed a few applications that provide a service similar to our application design and noted the different users stories to help implement ways to avoid these situations when designing and developing . 
 ***
 
 

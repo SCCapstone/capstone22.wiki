@@ -23,6 +23,8 @@
 
  **Week of 9/19/2021**
 
+This week I have watched some videos on app development while taking into account our 3 personas, that way I can begin my own research into how I will help my team develop a barista app.
+
  **Week of 9/12/2021**
 
 This week I have created 3 user stories for Emma Church, the student barista, and 1 user story for Abdulla Shari. I have also made a few very minor corrections to Brianna's persona that she created - Emma Church. I also got together with my group so we could discuss what steps we needed to take this week to move forward and we successfully did that.

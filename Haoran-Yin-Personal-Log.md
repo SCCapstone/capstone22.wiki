@@ -1,3 +1,11 @@
+9/19/2021
+
+This week I checked out some information on the app we see as an example.
+
+9/12/2021
+
+This week I helped created 4 user stories for our group.
+
 9/5/2021
 
-Personal Log created.
+Personal Log created. Project confirmed.

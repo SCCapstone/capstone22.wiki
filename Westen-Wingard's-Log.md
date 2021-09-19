@@ -22,6 +22,9 @@
 
  **Week of 9/19/2021**
 
+   - This week I reviewed over a old home rental app that I helped create in a previous class I took last year. Brainstormed some possible ideas on how we should design our app.
+
+
  **Week of 9/12/2021**
 
    - This week I created the persona #1 for Jon Kenneth pursuing Business management degree while he works part time at the coffee shop. I also made some edits to the user stories. 

@@ -21,6 +21,7 @@
  **Week of 9/26/2021**
 
  **Week of 9/19/2021**
+- Reviewed the current plans we have for the project along with issues raised during the personas and user stories milestone to figure out how to move forward with the project in the future.
 
  **Week of 9/12/2021**
 - Created the entire Persona for Emma Church and assisted others in the creation of the User Stories. We also all met in a call to discuss future plans and what our application will entail. 

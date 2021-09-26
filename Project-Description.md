@@ -8,3 +8,5 @@ The Barista Coffee application will allow its users to make a selection between 
 
 
 Platform target: The Barista Coffee application goal is to target a variety of customers by allowing each user to conveniently modify their orders to their liking in a fast environment. 
+
+Languages: JavaScript 

@@ -56,7 +56,7 @@ Week of 10/3/2021
 Week of 9/26/2021
 
 
-For this week I have created the technology portion in the Project Description, implemented two design models to apply to the application, inserted modifications to the application pages - payment, checkout, order menu and rewards. I have also created a issue on how to properly submit the milestones work and collaborated with my team when working to design various application pages. 
+For this week I have created the technology portion in the Project Description, and the Design wiki for the information to be uploaded. I have also implemented two design models to apply to the application, inserted modifications to the application pages - payment, checkout, order menu and rewards. I have also created a issue on how to properly submit the milestones work and collaborated with my team when working to design various application pages. 
 
 ***
 

@@ -1,6 +1,6 @@
 **Design Selection:**
 
-_Barista Coffee Application _
+_Barista Coffee Application_
 
 What will users be able to do with your app? 
 

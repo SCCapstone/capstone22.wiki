@@ -14,11 +14,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Home Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **Inbox Page:**
 
@@ -26,11 +32,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Saved Orders Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **Settings Page:**
 
@@ -38,11 +50,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Purchase History Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **Payment Plans Page:**
 
@@ -50,11 +68,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Profile Settings Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **Change Password Page:**
 
@@ -62,11 +86,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Customer Support Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **App Settings Page:**
 
@@ -74,11 +104,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Wallet Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **Checkout Page:**
 
@@ -86,11 +122,17 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Menu Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+
 
 **Cart/Payment Page:**
 
@@ -98,14 +140,23 @@ Description:
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Promotions Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
 
+--------------------------------------------------------------
+
+
 **Rewards Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
 
 Description:
+
+--------------------------------------------------------------
+

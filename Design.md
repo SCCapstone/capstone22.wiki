@@ -10,7 +10,7 @@ Description:
 
 **Sign Up Page:**
 
-<img width="266" alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" width="200" height="350">
+<img width="266" alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="350">
 
 Description:
 

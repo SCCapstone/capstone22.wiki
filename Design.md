@@ -109,7 +109,7 @@ Description: This is the settings page where you can see location services, biom
 
 **Wallet Page:**
 
-<img alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" width="200" height="500">
+<img alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" height="500">
 
 Description: This is the wallet page where you can scan your bar code for payments.
 

@@ -64,7 +64,7 @@ Description: This is your purchase history where you can see previous orders and
 
 **Payment Plans Page:**
 
-<img width="255" alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png" width="200" height="350">
+<img width="253" alt="PaymentPlansPage" src="https://user-images.githubusercontent.com/70106441/134835396-5792e454-e38a-409d-9d39-7714649dd6a3.png" width="200" height="350">
 
 Description: This is the payment plans where you can add PayPal add new card and purchase gift card. 
 
@@ -134,9 +134,9 @@ Description: This is the menu page where it shows the drinks. Where you can see 
 --------------------------------------------------------------
 
 
-**Cart/Payment Page:**
+**Payment Page:**
 
-<img width="256" alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" width="200" height="350">
+<img width="255" alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png" width="200" height="350">
 
 Description:
 

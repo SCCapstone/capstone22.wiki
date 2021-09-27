@@ -4,7 +4,7 @@ This is our Design Page that will act as an index for our Figma Designed Applica
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" height="350">
 
-Description:
+Description: This is the Carolina Coffee login page where you input your username and password to login.
 
 --------------------------------------------------------------
 
@@ -12,7 +12,7 @@ Description:
 
 <img width="266" alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="350">
 
-Description:
+Description: This is the sign up page where you can put personal info in to make account.
 
 --------------------------------------------------------------
 
@@ -21,7 +21,7 @@ Description:
 
 <img width="255" alt="HomePage" src="https://user-images.githubusercontent.com/70106441/134835388-dcad3ac7-f339-42bf-a472-cce3b7caccee.png" width="200" height="350">
 
-Description:
+Description: This is the home page 
 
 --------------------------------------------------------------
 

@@ -21,7 +21,7 @@
 ------------------------
  **Week of 9/26/2021**
 
-This week I have learned some new things about Figma (our groups app designing application - prototypes). I have also contributed to creating and designing several pages, as well as editing other pages that I did not create (because my team members created them). I have created our current Account page, Home Page, and I have so far made edits to the login page by redesigning and creating the login buttons, and more. Lastly, I have also created all of the bottom page button icons (ie. cart, wallet, home, order, and rewards - buttons). I also managed and organized our Figma app pages and created the bottom page home buttons that link to other pages, and more.
+This week I have learned some new things about Figma (our groups app designing application - prototypes). I have also contributed to creating and designing several pages, as well as editing other pages that I did not create (because my team members created them). I have created our current Account page, Home Page, +5-7 other pages and I have so far made edits to the all the pages, and more... Overall, I made a good contribution and so did my teammates. 
 
  **Week of 9/19/2021**
 

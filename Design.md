@@ -55,7 +55,7 @@ Description:
 
 **Purchase History Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="253" alt="PurchaseHistoryPage" src="https://user-images.githubusercontent.com/70106441/134835402-610f5fc2-fc95-4fca-8bc1-b271e50b9eee.png" width="200" height="350">
 
 Description:
 
@@ -64,7 +64,7 @@ Description:
 
 **Payment Plans Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="255" alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png" width="200" height="350">
 
 Description:
 
@@ -73,7 +73,7 @@ Description:
 
 **Profile Settings Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="257" alt="ProfilePage" src="https://user-images.githubusercontent.com/70106441/134835397-83485f30-80cc-4f2b-adce-2e060ee1f2b9.png" width="200" height="350">
 
 Description:
 
@@ -82,7 +82,7 @@ Description:
 
 **Change Password Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="253" alt="ChangePasswordPage" src="https://user-images.githubusercontent.com/70106441/134835366-cb302e6d-d3ff-4453-b3e0-4ab22af379b9.png" width="200" height="350">
 
 Description:
 
@@ -91,7 +91,7 @@ Description:
 
 **Customer Support Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="254" alt="SupportPage" src="https://user-images.githubusercontent.com/70106441/134835413-b3b8b58a-1836-41c9-a619-3f0eb527ac54.png" width="200" height="350">
 
 Description:
 
@@ -100,7 +100,7 @@ Description:
 
 **App Settings Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="254" alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" width="200" height="350">
 
 Description:
 
@@ -109,7 +109,7 @@ Description:
 
 **Wallet Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="253" alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" width="200" height="350">
 
 Description:
 
@@ -118,7 +118,7 @@ Description:
 
 **Checkout Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="256" alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" width="200" height="350">
 
 Description:
 
@@ -127,7 +127,7 @@ Description:
 
 **Menu Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="255" alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" width="200" height="350">
 
 Description:
 
@@ -136,7 +136,7 @@ Description:
 
 **Cart/Payment Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="256" alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" width="200" height="350">
 
 Description:
 
@@ -145,7 +145,7 @@ Description:
 
 **Promotions Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="255" alt="PromoPage" src="https://user-images.githubusercontent.com/70106441/134835399-b33c591c-f578-45ec-9e21-fd89eaafb1c9.png" width="200" height="350">
 
 Description:
 
@@ -154,7 +154,7 @@ Description:
 
 **Rewards Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="254" alt="RewardsPage" src="https://user-images.githubusercontent.com/70106441/134835403-7f1ff253-d127-4aed-8ba3-ae8760120352.png" width="200" height="350">
 
 Description:
 

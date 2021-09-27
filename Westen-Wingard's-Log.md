@@ -19,7 +19,7 @@
 
 ------------------------
  **Week of 9/26/2021**
-   - This week we created our app design layout on figma for our coffee app. I helped design the page layouts and met up with group and went over ideas we could possible use for the app.
+   - This week we created our app design layout on figma for our coffee app. I helped design the page layouts and met up with group and went over ideas we could possible use for the app. I also created the description for each picture for the milestone. 
 
  **Week of 9/19/2021**
 

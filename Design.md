@@ -138,7 +138,7 @@ Description: This is the menu page where it shows the drinks. Where you can see 
 
 <img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">
 
-Description:
+Description: This is the payment screen where you can change your payment and use reward points. You can add items and continue.
 
 --------------------------------------------------------------
 
@@ -147,7 +147,7 @@ Description:
 
 <img alt="PromoPage" src="https://user-images.githubusercontent.com/70106441/134835399-b33c591c-f578-45ec-9e21-fd89eaafb1c9.png" height="500">
 
-Description:
+Description: This is the promotions page where it shows you company promotes offered.
 
 --------------------------------------------------------------
 
@@ -156,7 +156,7 @@ Description:
 
 <img alt="RewardsPage" src="https://user-images.githubusercontent.com/70106441/134835403-7f1ff253-d127-4aed-8ba3-ae8760120352.png" height="500">
 
-Description:
+Description: This is the rewards page where it shows you the number of points of the rewards.
 
 --------------------------------------------------------------
 

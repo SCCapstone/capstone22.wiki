@@ -1,1 +1,1 @@
-Design
+This is our Design Page that will act as an index for our Figma Designed Application.

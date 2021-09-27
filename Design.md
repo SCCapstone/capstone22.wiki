@@ -10,7 +10,7 @@ Description: This is the Carolina Coffee login page where you input your usernam
 
 **Sign Up Page:**
 
-<img width="266" alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="350">
+<img width="266" alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="300">
 
 Description: This is the sign up page where you can put personal info in to make account.
 

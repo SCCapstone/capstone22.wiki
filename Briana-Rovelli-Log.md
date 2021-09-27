@@ -19,6 +19,7 @@
 
 ------------------------
  **Week of 9/26/2021**
+- Worked on the design of the application. I helped with the layout and made it have a cohesive color and structure. We also met to discuss future plans of the application and class.
 
  **Week of 9/19/2021**
 - Reviewed the current plans we have for the project along with issues raised during the personas and user stories milestone to figure out how to move forward with the project in the future.

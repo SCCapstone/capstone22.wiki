@@ -19,7 +19,7 @@ Description:
 
 **Home Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="255" alt="HomePage" src="https://user-images.githubusercontent.com/70106441/134835388-dcad3ac7-f339-42bf-a472-cce3b7caccee.png" width="200" height="350">
 
 Description:
 
@@ -28,7 +28,7 @@ Description:
 
 **Inbox Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="256" alt="InboxPage" src="https://user-images.githubusercontent.com/70106441/134835390-e224e017-c63e-40a3-b328-47a4cd479849.png" width="200" height="350">
 
 Description:
 
@@ -37,7 +37,7 @@ Description:
 
 **Saved Orders Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="257" alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" width="200" height="350">
 
 Description:
 
@@ -46,7 +46,7 @@ Description:
 
 **Settings Page:**
 
-<img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" width="200" height="350">
+<img width="254" alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" width="200" height="350">
 
 Description:
 

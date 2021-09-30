@@ -13,8 +13,7 @@ _The Barista Coffee application goal is to target a variety of customers by allo
 
 **Technology:**
 
-*  Framework (Android, Django, etc)
-*  Languages (Python, Swift, Kotlin, JavaScript, etc)
-*  IDE
-*  backend server? (firebase) hosting service? (google cloud) other services used?
-*  any other third-party libraries or APIs you plan to use?
+*  Framework: HTML5
+*  Languages: JavaScript
+*  IDE: Visual Studio Code 
+*  backend server: Google Cloud***

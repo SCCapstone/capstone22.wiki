@@ -13,7 +13,7 @@ _The Barista Coffee application goal is to target a variety of customers by allo
 
 **Technology:**
 
-*  Framework: HTML5
+*  Framework: iOS
 *  Languages: JavaScript
 *  IDE: Visual Studio Code 
 *  backend server: Google Cloud***

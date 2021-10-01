@@ -15,6 +15,6 @@ _The Barista Coffee application goal is to target a variety of customers by allo
 
 *  Framework: Android 
 *  Languages: JavaScript
-*  IDE: Visual Studio Code 
+*  IDE: VS Code
 *  backend server: Firebase
-*  Google Geolocation API
+*  API: Google Geolocation API

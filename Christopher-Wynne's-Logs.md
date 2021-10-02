@@ -18,7 +18,7 @@
 
  **Week of 10/3/2021**
 
-Thus week I cam to a conclusion with my team to decide on what operating system and IDE will plan to use to develop our coffee shop app.
+This week I came to a conclusion with my team to decide on what operating system and IDE will plan to use to develop our coffee shop app.
 
 ------------------------
  **Week of 9/26/2021**

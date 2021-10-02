@@ -49,6 +49,7 @@ Week of 10/10/2021
 
 Week of 10/3/2021
 
+Closed all current issues, and this weeks milestone. Updated technology description wiki by collaborating with team based on current knowledge and experience to ensure a smooth transition when working on the development process.
 
 ***
 

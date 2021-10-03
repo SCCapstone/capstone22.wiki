@@ -16,6 +16,7 @@
  **Week of 10/10/2021**
 
  **Week of 10/3/2021**
+This week we decided to go with what system we will be using for our program and went over what needed to be done by next week.
 
 ------------------------
  **Week of 9/26/2021**

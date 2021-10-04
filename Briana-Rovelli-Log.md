@@ -16,6 +16,7 @@
  **Week of 10/10/2021**
 
  **Week of 10/3/2021**
+- We edited our designs for the last project and also decided on what programs we will be using going forward, planning for our next project.
 
 ------------------------
  **Week of 9/26/2021**

@@ -16,6 +16,9 @@
 
  **Week of 10/10/2021**
 
+https://github.com/SCCapstone/research-milestone-WestDrop
+This week I worked on my individual assignment, watched videos on how to use android studio program, looked into methods for coding, and more.
+
  **Week of 10/3/2021**
 
 This week I came to a conclusion with my team to decide on what operating system and IDE will plan to use to develop our coffee shop app.

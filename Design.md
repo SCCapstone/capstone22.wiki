@@ -127,7 +127,7 @@ Description: This is the checkout page where you will be shown your subtotal tax
 
 **Menu Page:**
 
-<img alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" height="500">
+<img width="150" alt="Screen Shot 2021-10-07 at 9 55 23 PM" src="https://user-images.githubusercontent.com/55643633/136486255-170aa56a-0bc1-459d-af7c-ed49431dd4c7.png">
 
 Description: This is the menu page where it shows the drinks. Where you can see your featured previous and favorite tabs.
 

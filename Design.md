@@ -127,13 +127,21 @@ Description: This is the checkout page where you will be shown your subtotal tax
 
 **Menu Page:**
 
-<img width="150" alt="Screen Shot 2021-10-07 at 9 55 23 PM" src="https://user-images.githubusercontent.com/55643633/136486255-170aa56a-0bc1-459d-af7c-ed49431dd4c7.png">
+<img alt="Screen Shot 2021-10-07 at 9 55 23 PM" src="https://user-images.githubusercontent.com/55643633/136486255-170aa56a-0bc1-459d-af7c-ed49431dd4c7.png" height="500">
 
 Description: This is the menu page where it shows the drinks. Where you can see your featured previous and favorite tabs.
 
 --------------------------------------------------------------
 
 
+**Menu Page: Customize you drink**
+
+<img alt="Screen Shot 2021-10-07 at 9 55 37 PM" src="https://user-images.githubusercontent.com/55643633/136486257-31e56949-ec98-4fcd-998a-bd6dd14f4acc.png" height="500">
+
+Description: This is the menu customization screen where the user can modify the drink to their preference.
+
+
+--------------------------------------------------------------
 **Payment Page:**
 
 <img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">

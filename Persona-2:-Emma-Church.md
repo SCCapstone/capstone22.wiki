@@ -1,4 +1,4 @@
-![Picture of Emma Church, a barista](https://images.pexels.com/photos/4349842/pexels-photo-4349842.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260)
+![Picture of Emma Church, a barista](https://images.pexels.com/photos/4349842/pexels-photo-4349842.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=150&w=150)
 
 **Emma Church**, _the student barista_
 

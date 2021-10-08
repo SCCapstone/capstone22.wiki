@@ -1,4 +1,4 @@
-![](https://github.com/SCCapstone/capstone22/blob/main/istockphoto-470685204-612x612.jpg)
+<img width="150" alt="Screen Shot 2021-10-07 at 10 01 27 PM" src="https://user-images.githubusercontent.com/55643633/136486785-ee30d0b1-d14d-4cb2-82cf-060280365b6f.png">
 
 
 Abdulla Shari, entrepreneur 

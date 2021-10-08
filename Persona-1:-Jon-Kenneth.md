@@ -1,4 +1,4 @@
-![](https://github.com/SCCapstone/capstone22/blob/main/depositphotos_65699901-stock-photo-black-man-keeping-arms-crossed.jpg)Pending discussion 
+<img width="150" alt="Screen Shot 2021-10-07 at 10 02 04 PM" src="https://user-images.githubusercontent.com/55643633/136486813-c8574279-dc65-4a3a-993f-8c96e2dabbc0.png">
 
 
 About:

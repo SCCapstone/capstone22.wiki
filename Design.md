@@ -142,6 +142,15 @@ Description: This is the menu customization screen where the user can modify the
 
 
 --------------------------------------------------------------
+
+
+**Nutrition Page**
+
+<img alt="Screen Shot 2021-10-07 at 9 55 14 PM" src="https://user-images.githubusercontent.com/55643633/136486252-d11a163a-95ee-4562-a1d0-f5ae53681cfe.png" height="500">
+
+Description: This is the nutritional page containing the nutrition information for specific products selected. 
+
+--------------------------------------------------------------
 **Payment Page:**
 
 <img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">

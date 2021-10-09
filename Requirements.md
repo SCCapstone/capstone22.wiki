@@ -23,7 +23,7 @@ If the user selected to create a new account from the login page, they are sent 
 <img alt="HomePage" src="https://user-images.githubusercontent.com/70106441/134835388-dcad3ac7-f339-42bf-a472-cce3b7caccee.png" height="500">
 
 2.1 
-The user can view rewards points, and view promotional offers.
+Here on the home page of the application, the user can view their rewards points and view promotional offers. Clicking on the inbox button will send them to the Inbox page (2.2). Clicking on the saved button will send them to the Saved Orders page (2.3). Clicking on the rewards panel will send them to the Rewards page (). Clicking on the details of the promotional offer will send them to the order page () where they can learn more about the offer directly.
 
 --------------------------------------------------------------
 
@@ -32,7 +32,7 @@ The user can view rewards points, and view promotional offers.
 <img alt="InboxPage" src="https://user-images.githubusercontent.com/70106441/134835390-e224e017-c63e-40a3-b328-47a4cd479849.png" height="500">
 
 2.2 
-You can access your inbox page from the home page where you can see your messages that give you rewards.
+You can access your inbox page from the home page where you can see the messages that give you rewards. Promotional offers and important information will be sent to this inbox. If the user clicks on the details button of the message, it will send them to the page associated. In this case, the reward message would send them to the Rewards page ().
 
 --------------------------------------------------------------
 
@@ -41,7 +41,7 @@ You can access your inbox page from the home page where you can see your message
 <img alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" height="500">
 
 2.3
-From the home page you can access your saved orders in your favorites.
+This page shows previously saved orders the user can easily click to immediately add to their cart again.
 
 --------------------------------------------------------------
 

@@ -1,3 +1,7 @@
+10/3/2021
+
+We updated our design and requirement for the project.
+
 9/26/2021
 
 This week we decided the language we are going to use and the environment we want to do our development.

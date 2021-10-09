@@ -67,7 +67,7 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
 
-3.1
+4.1
 From the settings page the user can find the location services, biometrics, notifications, and about app options.
 
 --------------------------------------------------------------
@@ -76,7 +76,7 @@ From the settings page the user can find the location services, biometrics, noti
 
 <img alt="PurchaseHistoryPage" src="https://user-images.githubusercontent.com/70106441/134835402-610f5fc2-fc95-4fca-8bc1-b271e50b9eee.png" height="500">
 
-3.2
+4.2
 User can see your recent orders and find details about it.
 
 --------------------------------------------------------------
@@ -85,7 +85,7 @@ User can see your recent orders and find details about it.
 
 <img alt="PaymentPlansPage" src="https://user-images.githubusercontent.com/70106441/134835396-5792e454-e38a-409d-9d39-7714649dd6a3.png" height="500">
 
-3.3
+4.3
 User can add paypal information, add new cards, and purchase giftcards from this page. User can also learn more about your payments button.
 
 --------------------------------------------------------------

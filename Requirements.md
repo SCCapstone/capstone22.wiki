@@ -1,18 +1,10 @@
 
-**Sign Up Page:**
-
-<img alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="500">
-
-1.1
-The user can sign up by entering their personal information starting with: First Name, Last Name, Email, and Password. 
-
---------------------------------------------------------------
 **Login Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" height="500">
 
-1.2
-The user can login by entering a unique username and password, or the user can create a new account. 
+1.1
+This is the first page a user sees when they open the application. The user can login by entering a unique username and password or the user can create a new account, which would send them to the signup page (1.2).
 
 --------------------------------------------------------------
 
@@ -20,8 +12,8 @@ The user can login by entering a unique username and password, or the user can c
 
 <img alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="500">
 
-1.3
-The user can select sign up from the login page and input first, last names, email, password, and button to accept terms of use and finally create account button.
+1.2
+If the user selected to create a new account from the login page, they are sent to this screen. They input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen (1.1) to log in with the new information they provided.
 
 
 --------------------------------------------------------------

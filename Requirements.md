@@ -5,6 +5,7 @@
 
 1.1.1
 The user can create a new account by clicking the button for "Click here to create a new account", which would send them to the signup page (1.2).
+
 1.1.2
 Users can log in by entering a unique username and password. Once they have successfully logged in, they are sent to the home page of the application (2.1).
 
@@ -17,6 +18,7 @@ Users can log in by entering a unique username and password. Once they have succ
 
 1.2.1
 User can input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen (1.1) to log in with the new information they provided.
+
 1.2.2
 Created account is saved in the application for future log in.
 
@@ -29,14 +31,19 @@ Created account is saved in the application for future log in.
 
 1.3.1
 Here on the home page of the application, the user can view their rewards points and view promotional offers. 
+
 1.3.2
 Users can access this page again by pressing the Home button at the bottom of the screen.
+
 1.3.3
 Users clicking on the inbox button will send them to the Inbox page (2.2). 
+
 1.3.4
 Users clicking on the saved button will send them to the Saved Orders page (2.3). 
+
 1.3.5
 Users clicking on the rewards panel will send them to the Rewards page (). 
+
 1.3.6
 Users clicking on the details of the promotional offer will send them to the order page () where they can learn more about the offer directly.
 

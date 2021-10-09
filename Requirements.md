@@ -91,6 +91,36 @@ User can add paypal information, add new cards, and purchase giftcards from this
 --------------------------------------------------------------
 # Section 2: Server End
 
+2.1.1
+Server can store Users' information in a database.
+
+2.1.2
+Server can store Stores' information in a database.
+
+2.2.1
+Server can keep track of stores' availability.
+
+2.2.2
+Server can accept or deny users' order according to stores' availability.
+
+2.2.3
+Server can push realtime offers and rewards to users.
+
+2.3.1
+Server can process online payments.
+
+2.3.2
+Server can process multiple tasks simultaneously.
+
+2.4.1
+Server can send orders to the store that user chooses.
+
+2.4.2
+Server can send notification to users that their order is ready to be picked up.
+
+2.4.3
+Server can send notification of any stores supply shortage that may affect users' orders.
+
 
 --------------------------------------------------------------
 # Section 3: Store End APP

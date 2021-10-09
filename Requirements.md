@@ -4,7 +4,10 @@
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" height="500">
 
 1.1.1
-This is the first page a user sees when they open the application. The user can login by entering a unique username and password or the user can create a new account, which would send them to the signup page (1.2). Once they have successfully logged in, they are sent to the home page of the application (2.1).
+The user can create a new account by clicking the button for "Click here to create a new account", which would send them to the signup page (1.2).
+1.1.2
+Users can log in by entering a unique username and password. Once they have successfully logged in, they are sent to the home page of the application (2.1).
+
 
 --------------------------------------------------------------
 
@@ -12,8 +15,10 @@ This is the first page a user sees when they open the application. The user can 
 
 <img alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="500">
 
-1.1.2
-If the user selected to create a new account from the login page, they are sent to this screen. They input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen (1.1) to log in with the new information they provided.
+1.2.1
+User can input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen (1.1) to log in with the new information they provided.
+1.2.2
+Created account is saved in the application for future log in.
 
 
 --------------------------------------------------------------
@@ -22,8 +27,18 @@ If the user selected to create a new account from the login page, they are sent 
 
 <img alt="HomePage" src="https://user-images.githubusercontent.com/70106441/134835388-dcad3ac7-f339-42bf-a472-cce3b7caccee.png" height="500">
 
-1.2.1 
-Here on the home page of the application, the user can view their rewards points and view promotional offers. Clicking on the inbox button will send them to the Inbox page (2.2). Clicking on the saved button will send them to the Saved Orders page (2.3). Clicking on the rewards panel will send them to the Rewards page (). Clicking on the details of the promotional offer will send them to the order page () where they can learn more about the offer directly.
+1.3.1
+Here on the home page of the application, the user can view their rewards points and view promotional offers. 
+1.3.2
+Users can access this page again by pressing the Home button at the bottom of the screen.
+1.3.3
+Users clicking on the inbox button will send them to the Inbox page (2.2). 
+1.3.4
+Users clicking on the saved button will send them to the Saved Orders page (2.3). 
+1.3.5
+Users clicking on the rewards panel will send them to the Rewards page (). 
+1.3.6
+Users clicking on the details of the promotional offer will send them to the order page () where they can learn more about the offer directly.
 
 --------------------------------------------------------------
 

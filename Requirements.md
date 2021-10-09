@@ -1,9 +1,9 @@
-
+# Section 1: User End APP
 **Login Page:**
 
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" height="500">
 
-1.1
+1.1.1
 This is the first page a user sees when they open the application. The user can login by entering a unique username and password or the user can create a new account, which would send them to the signup page (1.2). Once they have successfully logged in, they are sent to the home page of the application (2.1).
 
 --------------------------------------------------------------
@@ -12,7 +12,7 @@ This is the first page a user sees when they open the application. The user can 
 
 <img alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="500">
 
-1.2
+1.1.2
 If the user selected to create a new account from the login page, they are sent to this screen. They input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen (1.1) to log in with the new information they provided.
 
 
@@ -22,7 +22,7 @@ If the user selected to create a new account from the login page, they are sent 
 
 <img alt="HomePage" src="https://user-images.githubusercontent.com/70106441/134835388-dcad3ac7-f339-42bf-a472-cce3b7caccee.png" height="500">
 
-2.1 
+1.2.1 
 Here on the home page of the application, the user can view their rewards points and view promotional offers. Clicking on the inbox button will send them to the Inbox page (2.2). Clicking on the saved button will send them to the Saved Orders page (2.3). Clicking on the rewards panel will send them to the Rewards page (). Clicking on the details of the promotional offer will send them to the order page () where they can learn more about the offer directly.
 
 --------------------------------------------------------------
@@ -31,7 +31,7 @@ Here on the home page of the application, the user can view their rewards points
 
 <img alt="InboxPage" src="https://user-images.githubusercontent.com/70106441/134835390-e224e017-c63e-40a3-b328-47a4cd479849.png" height="500">
 
-2.2 
+1.2.2 
 You can access your inbox page from the home page where you can see the messages that give you rewards. Promotional offers and important information will be sent to this inbox. If the user clicks on the details button of the message, it will send them to the page associated. In this case, the reward message would send them to the Rewards page ().
 
 --------------------------------------------------------------
@@ -40,7 +40,7 @@ You can access your inbox page from the home page where you can see the messages
 
 <img alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" height="500">
 
-2.3
+1.2.3
 This page shows previously saved orders the user can easily click to immediately add to their cart again.
 
 --------------------------------------------------------------
@@ -49,7 +49,7 @@ This page shows previously saved orders the user can easily click to immediately
 
 <img alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" height="500">
 
-3.1
+1.3.1
 Selecting the Pay button at the bottom of the screen will lead the user to this page. It shows a QR code the cashier can scan to have the user pay in person with the points being added to the user's account automatically. This screen is used for in-person purchases only. To add new payment methods to use here, the user should add them to the Payment Plans page in the Account settings ().
 
 --------------------------------------------------------------
@@ -58,7 +58,7 @@ Selecting the Pay button at the bottom of the screen will lead the user to this 
 
 <img alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" height="500">
 
-3.1
+1.3.2
 Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. The user can click on a type to find specific options. Clicking on those specific options will lead them to the Menu Details page ().
 
 --------------------------------------------------------------
@@ -67,7 +67,7 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
 
-4.1
+1.4.1
 From the settings page the user can find the location services, biometrics, notifications, and about app options.
 
 --------------------------------------------------------------
@@ -76,7 +76,7 @@ From the settings page the user can find the location services, biometrics, noti
 
 <img alt="PurchaseHistoryPage" src="https://user-images.githubusercontent.com/70106441/134835402-610f5fc2-fc95-4fca-8bc1-b271e50b9eee.png" height="500">
 
-4.2
+1.4.2
 User can see your recent orders and find details about it.
 
 --------------------------------------------------------------
@@ -85,31 +85,15 @@ User can see your recent orders and find details about it.
 
 <img alt="PaymentPlansPage" src="https://user-images.githubusercontent.com/70106441/134835396-5792e454-e38a-409d-9d39-7714649dd6a3.png" height="500">
 
-4.3
+1.4.3
 User can add paypal information, add new cards, and purchase giftcards from this page. User can also learn more about your payments button.
 
 --------------------------------------------------------------
+# Section 2: Server End
 
-** **
-
-
-3
 
 --------------------------------------------------------------
-
-** **
-
-
-4
-
---------------------------------------------------------------
-
-** **
-
-
-5
-
---------------------------------------------------------------
+# Section 3: Store End APP
 
 
 

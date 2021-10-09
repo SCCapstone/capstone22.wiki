@@ -45,6 +45,15 @@ This page shows previously saved orders the user can easily click to immediately
 
 --------------------------------------------------------------
 
+**Pay / Wallet**
+
+<img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
+
+3.1
+Selecting the Pay button at the bottom of the screen will lead the user to this page. It shows a QR code the cashier can scan to have the user pay in person with the points being added to the user's account automatically. This screen is used for in-person purchases only. To add new payment methods to use here, the user should add them to the Payment Plans page in the Account settings ().
+
+--------------------------------------------------------------
+
 **Settings**
 
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">

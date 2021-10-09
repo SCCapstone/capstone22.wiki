@@ -4,7 +4,7 @@
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" height="500">
 
 1.1
-This is the first page a user sees when they open the application. The user can login by entering a unique username and password or the user can create a new account, which would send them to the signup page (1.2).
+This is the first page a user sees when they open the application. The user can login by entering a unique username and password or the user can create a new account, which would send them to the signup page (1.2). Once they have successfully logged in, they are sent to the home page of the application (2.1).
 
 --------------------------------------------------------------
 

@@ -53,8 +53,12 @@ Users clicking on the details of the promotional offer will send them to the ord
 
 <img alt="InboxPage" src="https://user-images.githubusercontent.com/70106441/134835390-e224e017-c63e-40a3-b328-47a4cd479849.png" height="500">
 
-1.2.2 
-You can access your inbox page from the home page where you can see the messages that give you rewards. Promotional offers and important information will be sent to this inbox. If the user clicks on the details button of the message, it will send them to the page associated. In this case, the reward message would send them to the Rewards page ().
+1.4.1 
+Users can see promotional offers and important information that will be sent to this inbox. 
+
+1.4.2
+If the user clicks on the details button of the message, it will send them to the page associated. In this case, the reward message would send them to the Rewards page ().
+ 
 
 --------------------------------------------------------------
 
@@ -62,8 +66,11 @@ You can access your inbox page from the home page where you can see the messages
 
 <img alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" height="500">
 
-1.2.3
-This page shows previously saved orders the user can easily click to immediately add to their cart again.
+1.5.1
+Users can click on a saved drink to immediately add to their cart again.
+
+1.5.2
+If no drinks are saved, Users will see a message telling them they can add drinks to this section in the Order section.
 
 --------------------------------------------------------------
 
@@ -71,8 +78,17 @@ This page shows previously saved orders the user can easily click to immediately
 
 <img alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" height="500">
 
-1.3.1
-Selecting the Pay button at the bottom of the screen will lead the user to this page. It shows a QR code the cashier can scan to have the user pay in person with the points being added to the user's account automatically. This screen is used for in-person purchases only. To add new payment methods to use here, the user should add them to the Payment Plans page in the Account settings ().
+1.6.1
+Users can access this page again by pressing the Pay button at the bottom of the screen.
+
+1.6.2
+The user is shown a QR code the cashier can scan.
+
+1.6.3
+Scanning the QR code will allow users to pay with the card on their account.
+
+1.6.4
+User has points awarded to their account for their purchase. 
 
 --------------------------------------------------------------
 

@@ -47,10 +47,19 @@ This page shows previously saved orders the user can easily click to immediately
 
 **Pay / Wallet**
 
-<img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
+<img alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" height="500">
 
 3.1
 Selecting the Pay button at the bottom of the screen will lead the user to this page. It shows a QR code the cashier can scan to have the user pay in person with the points being added to the user's account automatically. This screen is used for in-person purchases only. To add new payment methods to use here, the user should add them to the Payment Plans page in the Account settings ().
+
+--------------------------------------------------------------
+
+**Menu**
+
+<img alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" height="500">
+
+3.1
+Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. The user can click on a type to find specific options. Clicking on those specific options will lead them to the Menu Details page ().
 
 --------------------------------------------------------------
 

@@ -116,13 +116,7 @@ Description: This is the wallet page where you can scan your bar code for paymen
 --------------------------------------------------------------
 
 
-**Checkout Page:**
 
-<img alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" height="500">
-
-Description: This is the checkout page where you will be shown your subtotal tax and total, given the items in your cart. You can also place your order with this. 
-
---------------------------------------------------------------
 
 
 **Menu Page:**

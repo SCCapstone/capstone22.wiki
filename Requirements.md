@@ -62,32 +62,20 @@ If the user clicks on the details button of the message, it will send them to th
 
 --------------------------------------------------------------
 
-**Saved Orders**
-
-<img alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" height="500">
-
-1.5.1
-Users can click on a saved drink to immediately add to their cart again.
-
-1.5.2
-If no drinks are saved, Users will see a message telling them they can add drinks to this section in the Order section.
-
---------------------------------------------------------------
-
 **Pay / Wallet**
 
 <img alt="WalletPage" src="https://user-images.githubusercontent.com/70106441/134835415-a97f15f8-d54d-4e57-beca-9240cc81c146.png" height="500">
 
-1.6.1
+1.5.1
 Users can access this page again by pressing the Pay button at the bottom of the screen.
 
-1.6.2
+1.5.2
 The user is shown a QR code the cashier can scan.
 
-1.6.3
+1.5.3
 Scanning the QR code will allow users to pay with the card on their account.
 
-1.6.4
+1.5.4
 User has points awarded to their account for their purchase. 
 
 --------------------------------------------------------------
@@ -96,7 +84,7 @@ User has points awarded to their account for their purchase.
 
 <img alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" height="500">
 
-1.3.2
+1.6.1
 Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. The user can click on a type to find specific options. Clicking on those specific options will lead them to the Menu Details page ().
 
 --------------------------------------------------------------
@@ -105,7 +93,7 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 <img alt="Screen Shot 2021-10-07 at 9 55 37 PM" src="https://user-images.githubusercontent.com/55643633/136486257-31e56949-ec98-4fcd-998a-bd6dd14f4acc.png" height="500">
 
-1.3.3
+1.7.1
 From the Menu Page: "Customize your drink" the user can modify the drink temperature, type, size, and additional options.
 
 --------------------------------------------------------------
@@ -115,7 +103,7 @@ From the Menu Page: "Customize your drink" the user can modify the drink tempera
 
 <img alt="Screen Shot 2021-10-07 at 9 55 14 PM" src="https://user-images.githubusercontent.com/55643633/136486252-d11a163a-95ee-4562-a1d0-f5ae53681cfe.png" height="500">
 
-1.3.4
+1.7.2
 From the nutrition page the user can find the nutritional facts about the selected drink size and any modifications added.
 
 --------------------------------------------------------------
@@ -124,7 +112,7 @@ From the nutrition page the user can find the nutritional facts about the select
 
 <img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">
 
-1.3.5
+1.8.1
 From the payment page the user can begin their method of payment after completing their order. Methods of payment can be modified from the user in 1.4.3.
 
 --------------------------------------------------------------
@@ -133,8 +121,20 @@ From the payment page the user can begin their method of payment after completin
 
 <img alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" height="500">
 
-1.3.6
+1.8.2
 From the checkout page the user can review and finalize their order before placing it. 
+
+--------------------------------------------------------------
+
+**Saved Orders**
+
+<img alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" height="500">
+
+1.9.1
+Users can click on a saved drink to immediately add to their cart again.
+
+1.9.2
+If no drinks are saved, Users will see a message telling them they can add drinks to this section in the Order section.
 
 --------------------------------------------------------------
 

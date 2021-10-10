@@ -103,10 +103,9 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 **Menu Page: Customize your drink**
 
-
-1.3.3
 <img alt="Screen Shot 2021-10-07 at 9 55 37 PM" src="https://user-images.githubusercontent.com/55643633/136486257-31e56949-ec98-4fcd-998a-bd6dd14f4acc.png" height="500">
 
+1.3.3
 From the Menu Page: "Customize your drink" the user can modify the drink temperature, type, size, and additional options.
 
 --------------------------------------------------------------

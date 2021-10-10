@@ -149,6 +149,7 @@ From the settings page the user can find the location services, biometrics, noti
 
 <img height="500" alt="Screen Shot 2021-10-10 at 10 44 49 AM" src="https://user-images.githubusercontent.com/55643633/136700698-d92f95ac-b50c-4fe1-a29e-893f9c1cec00.png">
 
+1.9.2
 User can view history, payment plans, and the account details: profile, change account password, customer support and settings. 
 
 --------------------------------------------------------------
@@ -157,7 +158,7 @@ User can view history, payment plans, and the account details: profile, change a
 
 <img alt="PurchaseHistoryPage" src="https://user-images.githubusercontent.com/70106441/134835402-610f5fc2-fc95-4fca-8bc1-b271e50b9eee.png" height="500">
 
-1.9.2
+1.9.3
 User can see your recent orders and find details about it.
 
 --------------------------------------------------------------
@@ -166,7 +167,7 @@ User can see your recent orders and find details about it.
 
 <img alt="PaymentPlansPage" src="https://user-images.githubusercontent.com/70106441/134835396-5792e454-e38a-409d-9d39-7714649dd6a3.png" height="500">
 
-1.9.3
+1.9.4
 User can add paypal information, add new cards, and purchase giftcards from this page. User can also learn more about your payments button.
 
 --------------------------------------------------------------
@@ -175,16 +176,16 @@ User can add paypal information, add new cards, and purchase giftcards from this
 
 <img height=500 alt="Screen Shot 2021-10-10 at 10 35 06 AM" src="https://user-images.githubusercontent.com/55643633/136700568-0534b5c1-e9e4-4567-9504-55d4f851e727.png">
 
-1.9.4
+1.9.5
 From the profile screen, the user can view or modify their profile data: Email, First Name, Last Name, Phone Number, and Date of Birth.
 
 --------------------------------------------------------------
 
 **Change Password**
 
-<img width="134" alt="Screen Shot 2021-10-10 at 10 45 02 AM" src="https://user-images.githubusercontent.com/55643633/136700708-141af6b8-c16b-4491-9ec3-d4053ecc586f.png">
+<img height="500" alt="Screen Shot 2021-10-10 at 10 45 02 AM" src="https://user-images.githubusercontent.com/55643633/136700708-141af6b8-c16b-4491-9ec3-d4053ecc586f.png">
 
-1.9.5
+1.9.6
 From the change password screen, the user can change their password. 
 
 
@@ -194,7 +195,7 @@ From the change password screen, the user can change their password.
 
 <img height="500" alt="Screen Shot 2021-10-10 at 10 45 22 AM" src="https://user-images.githubusercontent.com/55643633/136700715-99a4ce45-9dda-4aec-be84-00b0164c39c7.png">
 
-1.9.6
+1.9.7
 From the support screen, the user can choose between: Frequently asked questions(FQA's), Rate Us, and Contact Us. 
 
 --------------------------------------------------------------

@@ -85,7 +85,7 @@ User has points awarded to their account for their purchase.
 <img alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" height="500">
 
 1.6.1
-Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. The user can click on a type to find specific options. Clicking on those specific options will lead them to the Menu Details page ().
+Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. The user can click on a type to find specific options. Clicking on those specific options will lead them to the Menu Details page (1.6.2).
 
 --------------------------------------------------------------
 
@@ -93,7 +93,7 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 <img alt="Screen Shot 2021-10-07 at 9 55 37 PM" src="https://user-images.githubusercontent.com/55643633/136486257-31e56949-ec98-4fcd-998a-bd6dd14f4acc.png" height="500">
 
-1.7.1
+1.6.2
 From the Menu Page: "Customize your drink" the user can modify the drink temperature, type, size, and additional options.
 
 --------------------------------------------------------------
@@ -103,7 +103,7 @@ From the Menu Page: "Customize your drink" the user can modify the drink tempera
 
 <img alt="Screen Shot 2021-10-07 at 9 55 14 PM" src="https://user-images.githubusercontent.com/55643633/136486252-d11a163a-95ee-4562-a1d0-f5ae53681cfe.png" height="500">
 
-1.7.2
+1.6.3
 From the nutrition page the user can find the nutritional facts about the selected drink size and any modifications added.
 
 --------------------------------------------------------------
@@ -112,8 +112,8 @@ From the nutrition page the user can find the nutritional facts about the select
 
 <img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">
 
-1.8.1
-From the payment page the user can begin their method of payment after completing their order. Methods of payment can be modified from the user in 1.4.3.
+1.7.1
+From the payment page the user can begin their method of payment after completing their order. 
 
 --------------------------------------------------------------
 
@@ -121,7 +121,7 @@ From the payment page the user can begin their method of payment after completin
 
 <img alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" height="500">
 
-1.8.2
+1.7.2
 From the checkout page the user can review and finalize their order before placing it. 
 
 --------------------------------------------------------------
@@ -130,17 +130,17 @@ From the checkout page the user can review and finalize their order before placi
 
 <img alt="SavedOrdersPage" src="https://user-images.githubusercontent.com/70106441/134835404-599a1cc9-223d-4bc8-a420-9fc985ffc120.png" height="500">
 
-1.9.1
+1.8.1
 Users can click on a saved drink to immediately add to their cart again.
 
-1.9.2
+1.8.2
 If no drinks are saved, Users will see a message telling them they can add drinks to this section in the Order section.
 
 --------------------------------------------------------------
 
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
 
-2.1.1
+2.9.1
 From the settings page the user can find the location services, biometrics, notifications, and about app options.
 
 --------------------------------------------------------------
@@ -149,7 +149,7 @@ From the settings page the user can find the location services, biometrics, noti
 
 <img alt="PurchaseHistoryPage" src="https://user-images.githubusercontent.com/70106441/134835402-610f5fc2-fc95-4fca-8bc1-b271e50b9eee.png" height="500">
 
-2.2.1
+2.9.2
 User can see your recent orders and find details about it.
 
 --------------------------------------------------------------
@@ -158,7 +158,7 @@ User can see your recent orders and find details about it.
 
 <img alt="PaymentPlansPage" src="https://user-images.githubusercontent.com/70106441/134835396-5792e454-e38a-409d-9d39-7714649dd6a3.png" height="500">
 
-2.3.1
+2.9.3
 User can add paypal information, add new cards, and purchase giftcards from this page. User can also learn more about your payments button.
 
 --------------------------------------------------------------

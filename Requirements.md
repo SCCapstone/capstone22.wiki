@@ -354,12 +354,6 @@ Server can send notification to users that their order is ready to be picked up.
 2.4.3
 Server can send notification of any stores supply shortage that may affect users' orders.
 
-**Promotions**
-
-<img height="500" alt="Screen Shot 2021-10-10 at 5 07 51 PM" src="https://user-images.githubusercontent.com/55643633/136713077-1eafd402-3ad4-4cee-b510-86df385fba25.png">
-
-
-
 
 --------------------------------------------------------------
 # Section 3: Store End APP

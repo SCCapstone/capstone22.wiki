@@ -358,10 +358,12 @@ Server can send notification of any stores supply shortage that may affect users
 --------------------------------------------------------------
 # Section 3: Store End APP
 
+3.1.1 
+Store end application can let employees sign in.
 
-1.
-2.
-3.
-4.
-5.
-6.
+3.1.2
+Store end app can let the employee change password.
+
+3.2.1
+
+3.2.2

@@ -297,7 +297,30 @@ Selecting an option will open a popup where they can send information to a custo
 
 --------------------------------------------------------------
 
+**Promotions**
 
+<img height="500" alt="Screen Shot 2021-10-10 at 5 07 51 PM" src="https://user-images.githubusercontent.com/55643633/136713077-1eafd402-3ad4-4cee-b510-86df385fba25.png">
+
+1.15.1
+From the promotions page the user can view current promotional items.
+
+1.15.2
+The user can select the promotional item if listed which will redirect the user to the menu page. 
+
+--------------------------------------------------------------
+
+**Rewards**
+
+<img height="500" alt="Screen Shot 2021-10-10 at 5 07 59 PM" src="https://user-images.githubusercontent.com/55643633/136713044-f8488630-31ba-40b0-b433-6e517a9b6383.png">
+>
+
+1.16.1
+From the rewards page the user can view current awarded points based on purchase transactions.
+
+1.16.2 
+The user can apply awarded points by selecting details, which will take the user to the awarded item listed in the menu screen. 
+
+--------------------------------------------------------------
 
 # Section 2: Server End
 
@@ -331,9 +354,20 @@ Server can send notification to users that their order is ready to be picked up.
 2.4.3
 Server can send notification of any stores supply shortage that may affect users' orders.
 
+**Promotions**
+
+<img height="500" alt="Screen Shot 2021-10-10 at 5 07 51 PM" src="https://user-images.githubusercontent.com/55643633/136713077-1eafd402-3ad4-4cee-b510-86df385fba25.png">
+
+
+
 
 --------------------------------------------------------------
 # Section 3: Store End APP
 
 
-
+1.
+2.
+3.
+4.
+5.
+6.

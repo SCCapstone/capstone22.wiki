@@ -120,6 +120,24 @@ From the nutrition page the user can find the nutritional facts about the select
 
 --------------------------------------------------------------
 
+**Payment Page:**
+
+<img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">
+
+1.3.5
+From the payment page the user can begin their method of payment after completing their order. Methods of payment can be modified from the user in 1.4.3.
+
+--------------------------------------------------------------
+
+**Checkout Page:**
+
+<img alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" height="500">
+
+1.3.6
+From the checkout page the user can review and finalize their order before placing it. 
+
+--------------------------------------------------------------
+
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
 
 1.4.1
@@ -144,6 +162,8 @@ User can see your recent orders and find details about it.
 User can add paypal information, add new cards, and purchase giftcards from this page. User can also learn more about your payments button.
 
 --------------------------------------------------------------
+
+
 # Section 2: Server End
 
 2.1.1

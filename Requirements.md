@@ -362,8 +362,9 @@ Server can send notification of any stores supply shortage that may affect users
 Store end application can let employees sign in.
 
 3.1.2
-Store end app can let the employee change password.
+Store end can look up previous order from the user based of their phone number.
 
-3.2.1
+3.2.1 
+Store end can display orders placed by user.
 
-3.2.2
+

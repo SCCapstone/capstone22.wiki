@@ -4,10 +4,13 @@
 <img src="https://user-images.githubusercontent.com/70106441/134835392-d02be7be-cc9c-47c3-a02f-de6134def709.png" height="500">
 
 1.1.1
-The user can create a new account by clicking the button for "Click here to create a new account", which would send them to the signup page (1.2).
+The user can create a new account by clicking the button for "Click here to create a new account", which would send them to the signup page.
 
 1.1.2
-Users can log in by entering a unique username and password. Once they have successfully logged in, they are sent to the home page of the application (2.1).
+Users can log in by entering a unique username and password. 
+
+1.1.3
+Once they have successfully logged in, they are sent to the home page of the application.
 
 
 --------------------------------------------------------------
@@ -17,7 +20,7 @@ Users can log in by entering a unique username and password. Once they have succ
 <img alt="SignUpPage" src="https://user-images.githubusercontent.com/70106441/134835410-86261e7b-dc48-44a4-9488-69dfa7b4dec1.png" height="500">
 
 1.2.1
-User can input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen (1.1) to log in with the new information they provided.
+User can input their first and last name, email, and password to create their account. After they accept the terms of service, they can select "Create account" and are sent back to the login screen to log in with the new information they provided.
 
 1.2.2
 Created account is saved in the application for future log in.
@@ -36,16 +39,16 @@ Here on the home page of the application, the user can view their rewards points
 Users can access this page again by pressing the Home button at the bottom of the screen.
 
 1.3.3
-Users clicking on the inbox button will send them to the Inbox page (2.2). 
+Users clicking on the inbox button will send them to the Inbox page. 
 
 1.3.4
-Users clicking on the saved button will send them to the Saved Orders page (2.3). 
+Users clicking on the saved button will send them to the Saved Orders page. 
 
 1.3.5
-Users clicking on the rewards panel will send them to the Rewards page (). 
+Users clicking on the rewards panel will send them to the Rewards page. 
 
 1.3.6
-Users clicking on the details of the promotional offer will send them to the order page () where they can learn more about the offer directly.
+Users clicking on the details of the promotional offer will send them to the order page where they can learn more about the offer directly.
 
 --------------------------------------------------------------
 
@@ -57,7 +60,7 @@ Users clicking on the details of the promotional offer will send them to the ord
 Users can see promotional offers and important information that will be sent to this inbox. 
 
 1.4.2
-If the user clicks on the details button of the message, it will send them to the page associated. In this case, the reward message would send them to the Rewards page ().
+If the user clicks on the details button of the message, it will send them to the page associated. In this case, the reward message would send them to the Rewards page.
  
 
 --------------------------------------------------------------
@@ -85,7 +88,13 @@ User has points awarded to their account for their purchase.
 <img alt="MenuPage" src="https://user-images.githubusercontent.com/70106441/134835393-7b57cc1e-fe58-496d-9d7b-4e7f4e05f0b8.png" height="500">
 
 1.6.1
-Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. The user can click on a type to find specific options. Clicking on those specific options will lead them to the Menu Details page (1.6.2).
+Selecting the Order button at the bottom of the screen will lead the user to this page. It shows groupings of the types of items a user can order from the store. 
+
+1.6.2
+The user can click on a type to find specific options. 
+
+1.6.3
+Users clicking on those specific options will lead them to the Menu Customization page.
 
 --------------------------------------------------------------
 
@@ -93,8 +102,14 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 <img alt="Screen Shot 2021-10-07 at 9 55 37 PM" src="https://user-images.githubusercontent.com/55643633/136486257-31e56949-ec98-4fcd-998a-bd6dd14f4acc.png" height="500">
 
-1.6.2
+1.6.4
 From the Menu Page: "Customize your drink" the user can modify the drink temperature, type, size, and additional options.
+
+1.6.5
+If the user hits Continue, the drink is added to the user's cart.
+
+1.6.6
+If the user hits Nutrition, the user is sent to the nutrition page specifically about that drink.
 
 --------------------------------------------------------------
 
@@ -103,8 +118,8 @@ From the Menu Page: "Customize your drink" the user can modify the drink tempera
 
 <img alt="Screen Shot 2021-10-07 at 9 55 14 PM" src="https://user-images.githubusercontent.com/55643633/136486252-d11a163a-95ee-4562-a1d0-f5ae53681cfe.png" height="500">
 
-1.6.3
-From the nutrition page the user can find the nutritional facts about the selected drink size and any modifications added.
+1.6.7
+From the nutrition page, the user can find the nutritional facts about the selected drink size and any modifications added.
 
 --------------------------------------------------------------
 

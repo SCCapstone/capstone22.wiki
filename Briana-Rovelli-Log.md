@@ -14,6 +14,7 @@
  **Week of 10/17/2021**
 
  **Week of 10/10/2021**
+- Worked and finished the Research milestone. I made a simple application that takes text from the user inputs and makes it look like a character is saying it. (Note: I think that based on the deliverables in the Research milestone, my project should suffice, as it does take in user input and input it out in a unique way, but if mine was too simple, I'm very sorry.) I also worked on the User End portion of the Requirements milestone.
 
  **Week of 10/3/2021**
 - We edited our designs for the last project and also decided on what programs we will be using going forward, planning for our next project.

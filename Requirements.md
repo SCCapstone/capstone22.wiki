@@ -305,14 +305,14 @@ Selecting an option will open a popup where they can send information to a custo
 From the promotions page the user can view current promotional items.
 
 1.15.2
-The user can select the promotional item if listed which will redirect the user to the menu page. 
+The user can select details when a promotional offer is listed, this will direct the user to the menu screen. 
 
 --------------------------------------------------------------
 
 **Rewards**
 
 <img height="500" alt="Screen Shot 2021-10-10 at 5 07 59 PM" src="https://user-images.githubusercontent.com/55643633/136713044-f8488630-31ba-40b0-b433-6e517a9b6383.png">
->
+
 
 1.16.1
 From the rewards page the user can view current awarded points based on purchase transactions.

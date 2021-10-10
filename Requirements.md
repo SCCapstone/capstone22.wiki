@@ -101,7 +101,26 @@ Selecting the Order button at the bottom of the screen will lead the user to thi
 
 --------------------------------------------------------------
 
+**Menu Page: Customize you drink**
+
+1.3.3
+<img alt="Screen Shot 2021-10-07 at 9 55 37 PM" src="https://user-images.githubusercontent.com/55643633/136486257-31e56949-ec98-4fcd-998a-bd6dd14f4acc.png" height="500">
+
+Description: This is the menu customization screen where the user can modify the drink to their preference.
+
+
+--------------------------------------------------------------
+
+
+**Nutrition Page**
+
+1.3.4
+<img alt="Screen Shot 2021-10-07 at 9 55 14 PM" src="https://user-images.githubusercontent.com/55643633/136486252-d11a163a-95ee-4562-a1d0-f5ae53681cfe.png" height="500">
+
+Description: This is the nutritional page containing the nutrition information for specific products selected. 
 **Settings**
+
+--------------------------------------------------------------
 
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
 

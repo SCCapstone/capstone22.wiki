@@ -121,6 +121,9 @@ If the user hits Nutrition, the user is sent to the nutrition page specifically 
 1.6.7
 From the nutrition page, the user can find the nutritional facts about the selected drink size and any modifications added.
 
+1.6.8
+If the user taps Back, it sends them back to the Menu Customization page for that drink.
+
 --------------------------------------------------------------
 
 **Payment Page:**
@@ -128,7 +131,22 @@ From the nutrition page, the user can find the nutritional facts about the selec
 <img alt="PaymentPage" src="https://user-images.githubusercontent.com/70106441/134835394-ffb8110a-24c3-4439-a052-1570a9e02bc6.png"  height="500">
 
 1.7.1
-From the payment page the user can begin their method of payment after completing their order. 
+The user can select their method of payment after completing their order. 
+
+1.7.2
+The user clicking the Continue button will send them to the Checkout screen.
+
+1.7.3
+The user clicking the Add button under the payment methods will send them to the Payment Plans page.
+
+1.7.4
+The user clicking the Add button under the drink will send them to the Menu page, where they can add more drinks.
+
+1.7.5
+The user clicking on the drink itself will send them to the Menu Customization page, where they can make changes to their customizations.
+
+1.7.6
+The total amount shown is calculated by adding the price of all products in the cart along with tax.
 
 --------------------------------------------------------------
 
@@ -136,8 +154,20 @@ From the payment page the user can begin their method of payment after completin
 
 <img alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" height="500">
 
-1.7.2
-From the checkout page the user can review and finalize their order before placing it. 
+1.7.7
+From the checkout page, the user can review their entire cart and finalize their order before placing it. 
+
+1.7.8
+Subtotal without tax is calculated and shown.
+
+1.7.9
+Tax is calculated and shown.
+
+1.7.10
+Total is calculated by adding subtotal and tax and is shown on the screen.
+
+1.7.11
+The user tapping Place Order finalizes the order and sends the user back to the home page.
 
 --------------------------------------------------------------
 
@@ -157,6 +187,9 @@ If no drinks are saved, Users will see a message telling them they can add drink
 
 1.9.1
 From the settings page the user can find the location services, biometrics, notifications, and about app options.
+
+1.9.2
+Selecting an option will open a popup where they can change that specific setting.
 
 --------------------------------------------------------------
 

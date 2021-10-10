@@ -43,7 +43,7 @@ Week of 10/17/2021
 
 Week of 10/10/2021
 
-
+Created the requirements wiki. Closed  and  resolved issues related to images, and missing implementation of drink customization, and detail page for item(s) nutritional facts. Focused mainly on the User Requirements portion by updating, uploading, and collaborating with one other assigned teammate to this portion. Uploaded issues related to the PoC milestone. Collaborated to assign roles with teammates and conducted two meetings to ensure all segments of this weeks milestone is reviewed for completion. Updated design wiki based on issue of missing implementation of drink customization and nutritional facts detail page. 
 ***
 
 

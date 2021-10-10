@@ -182,6 +182,7 @@ Users can click on a saved drink to immediately add to their cart again.
 If no drinks are saved, Users will see a message telling them they can add drinks to this section in the Order section.
 
 --------------------------------------------------------------
+**Settings**
 
 <img alt="SettingsPage" src="https://user-images.githubusercontent.com/70106441/134835407-14c54ebd-0486-4931-9ae2-896780d9476b.png" height="500">
 
@@ -197,8 +198,29 @@ Selecting an option will open a popup where they can change that specific settin
 
 <img height="500" alt="Screen Shot 2021-10-10 at 10 44 49 AM" src="https://user-images.githubusercontent.com/55643633/136700698-d92f95ac-b50c-4fe1-a29e-893f9c1cec00.png">
 
-1.9.2
-User can view history, payment plans, and the account details: profile, change account password, customer support and settings. 
+1.9.3
+User can view history, payment plans, and the account details: profile, change account password, customer support and settings.
+
+1.9.4
+If the user clicks on the History button, it will send them to the Purchase history page.
+
+1.9.5
+If the user clicks on the Payment Plans button, it will send them to the Purchase Plans page.
+
+1.9.6
+If the user clicks on the Profile button, it will send them to the Profile page.
+
+1.9.7
+If the user clicks on the Change Password button, it will send them to the Change Password page
+.
+1.9.8
+If the user clicks on the Customer Support button, it will send them to the Customer Support page.
+
+1.9.9
+If the user clicks on the Settings button, it will send them to the Settings page.
+
+1.9.10
+Selecting the Account button at the bottom of the screen will lead the user to this page.
 
 --------------------------------------------------------------
 
@@ -206,8 +228,11 @@ User can view history, payment plans, and the account details: profile, change a
 
 <img alt="PurchaseHistoryPage" src="https://user-images.githubusercontent.com/70106441/134835402-610f5fc2-fc95-4fca-8bc1-b271e50b9eee.png" height="500">
 
-1.9.3
+1.10.1
 User can see your recent orders and find details about it.
+
+1.10.2
+User can click on the drink and go to the Menu Customization page for that drink.
 
 --------------------------------------------------------------
 
@@ -215,8 +240,17 @@ User can see your recent orders and find details about it.
 
 <img alt="PaymentPlansPage" src="https://user-images.githubusercontent.com/70106441/134835396-5792e454-e38a-409d-9d39-7714649dd6a3.png" height="500">
 
-1.9.4
-User can add paypal information, add new cards, and purchase giftcards from this page. User can also learn more about your payments button.
+1.11.1
+Users can add paypal information, add new cards, and purchase giftcards from this page.
+
+1.11.2
+Users can click on an Add payment method which will lead them to a screen to insert that information.
+
+1.11.3
+The user's payment method will be saved to their account for future use.
+
+1.11.4
+Users clicking the Contact button will send them to the Customer Support page.
 
 --------------------------------------------------------------
 
@@ -224,8 +258,17 @@ User can add paypal information, add new cards, and purchase giftcards from this
 
 <img height=500 alt="Screen Shot 2021-10-10 at 10 35 06 AM" src="https://user-images.githubusercontent.com/55643633/136700568-0534b5c1-e9e4-4567-9504-55d4f851e727.png">
 
-1.9.5
-From the profile screen, the user can view or modify their profile data: Email, First Name, Last Name, Phone Number, and Date of Birth.
+1.12.1
+From the profile screen, the user can view their profile data: Email, First Name, Last Name, Phone Number, and Date of Birth.
+
+1.12.2
+Users clicking the Edit button will allow them to modify the profile data.
+
+1.12.3
+User changing the profile data will be saved for future use.
+
+1.12.4
+Users cannot change the Birthday date.
 
 --------------------------------------------------------------
 
@@ -233,8 +276,11 @@ From the profile screen, the user can view or modify their profile data: Email, 
 
 <img height="500" alt="Screen Shot 2021-10-10 at 10 45 02 AM" src="https://user-images.githubusercontent.com/55643633/136700708-141af6b8-c16b-4491-9ec3-d4053ecc586f.png">
 
-1.9.6
+1.13.1
 From the change password screen, the user can change their password. 
+
+1.13.2
+The new password will be saved to replace the old password for future log-in.
 
 
 --------------------------------------------------------------
@@ -243,8 +289,11 @@ From the change password screen, the user can change their password.
 
 <img height="500" alt="Screen Shot 2021-10-10 at 10 45 22 AM" src="https://user-images.githubusercontent.com/55643633/136700715-99a4ce45-9dda-4aec-be84-00b0164c39c7.png">
 
-1.9.7
-From the support screen, the user can choose between: Frequently asked questions(FQA's), Rate Us, and Contact Us. 
+1.14.1
+From the support screen, the user can choose between: Frequently asked questions(FQA's), Rate Us, and Contact Us.
+
+1.14.2
+Selecting an option will open a popup where they can send information to a customer support page.
 
 --------------------------------------------------------------
 

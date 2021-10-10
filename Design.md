@@ -153,6 +153,14 @@ Description: This is the payment screen where you can change your payment and us
 
 --------------------------------------------------------------
 
+**Checkout Page:**
+
+<img alt="CheckOutPage" src="https://user-images.githubusercontent.com/70106441/134835379-8308256c-e924-44f1-a432-abf099d4b4be.png" height="500">
+
+
+Description: This is the checkout page where the user can finalize their shopping cart and method of payment.
+
+--------------------------------------------------------------
 
 **Promotions Page:**
 

@@ -113,9 +113,9 @@ From the Menu Page: "Customize your drink" the user can modify the drink tempera
 
 **Nutrition Page**
 
-1.3.4
 <img alt="Screen Shot 2021-10-07 at 9 55 14 PM" src="https://user-images.githubusercontent.com/55643633/136486252-d11a163a-95ee-4562-a1d0-f5ae53681cfe.png" height="500">
 
+1.3.4
 From the nutrition page the user can find the nutritional facts about the selected drink size and any modifications added.
 
 --------------------------------------------------------------

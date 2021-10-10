@@ -367,4 +367,20 @@ Store end can look up previous order from the user based of their phone number.
 3.2.1 
 Store end can display orders placed by user.
 
+3.2.2
+Store end can change current promotional offers.
 
+3.2.3 
+Store end can offer rewards on the users birthday.
+
+3.2.4
+Store end can scan the wallet QR code to either add or remove funds from the user.
+
+3.2.5
+Store end can redeem rewards.
+
+3.2.5
+Store end can adjust the store hours(change hours based on holidays).
+
+3.3.1 
+Store end can adjust menu items and their prices.

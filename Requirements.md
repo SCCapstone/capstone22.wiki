@@ -379,8 +379,6 @@ Store end can scan the wallet QR code to either add or remove funds from the use
 3.2.5
 Store end can redeem rewards.
 
-3.2.5
-Store end can adjust the store hours(change hours based on holidays).
 
 3.3.1 
 Store end can adjust menu items and their prices.
@@ -388,4 +386,3 @@ Store end can adjust menu items and their prices.
 3.4.1 
 Store end can email out promotional rewards.
 
-3.4

@@ -18,7 +18,7 @@
 
 https://github.com/SCCapstone/research-milestone-WestDrop
 
-This week I worked on my individual assignment, watched videos on how to use android studio program, looked into methods for coding, and more.
+This week I worked on my individual assignment, watched videos on how to use android studio program, looked into methods for coding, and more. I have also helped write this weeks Store end requirements section.
 
  **Week of 10/3/2021**
 

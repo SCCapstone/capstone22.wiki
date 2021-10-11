@@ -388,4 +388,4 @@ Store end can adjust menu items and their prices.
 3.4.1 
 Store end can email out promotional rewards.
 
-3
+3.4

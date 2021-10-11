@@ -96,6 +96,7 @@ The user can click on a type to find specific options.
 1.6.3
 Users clicking on those specific options will lead them to the Menu Customization page.
 
+
 --------------------------------------------------------------
 
 **Menu Page: Customize your drink**

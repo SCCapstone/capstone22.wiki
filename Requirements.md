@@ -183,7 +183,7 @@ Users can click on a saved drink to immediately add to their cart again.
 If no drinks are saved, Users will see a message telling them they can add drinks to this section in the Order section.
 
 1.8.3
-Users can select details to view previous order transaction details, like method payment, amount with tax and item(s) selected.
+Users can select details to view previous order transaction details, like payment method, amount with tax and item(s) selected.
 
 --------------------------------------------------------------
 **Settings**

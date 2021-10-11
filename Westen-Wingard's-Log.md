@@ -14,6 +14,7 @@
  **Week of 10/17/2021**
 
  **Week of 10/10/2021**
+This week I created my research milestone with Android studio and created my video of me going over my demo app. I also added 1.1-1.4 and Christopher an I did all of section threes requirements. We met as a group throughout the week to get everything done.
 
  **Week of 10/3/2021**
 This week we decided to go with what system we will be using for our program and went over what needed to be done by next week.

@@ -33,6 +33,8 @@
 
 * Description: The login view will contain a username and password text box to collect the users unique data and a login button to login in the application. 
 
+This view requires:
+
 * TEXT: Password
 * TEXT: Username
 * BUTTON: Login 
@@ -42,6 +44,8 @@
 **Sign Up View**
 
 * Description: The sign up view will contain a first name, last name, email, and password text field. As well as a "accept terms" to accept legal terms button, and a "create account" creates account button.  
+
+This view requires:
 
 * TEXT: First name 
 * TEXT: Last name
@@ -61,6 +65,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -73,6 +79,7 @@
 
 **Inbox View**
 
+This view requires:
 
 * Description:
 * BUTTON: //message a button?
@@ -88,6 +95,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -100,6 +109,8 @@
 
 
 * Description:
+
+This view requires:
 
 * BUTTON:
 * BUTTON:
@@ -115,6 +126,7 @@
 
 **Customize Your Drink View**
 
+This view requires:
 
 * Description:
 * BUTTON:
@@ -141,6 +153,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -158,6 +172,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -174,6 +190,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -185,6 +203,8 @@
 **Saved Orders View**
 
 * Description:
+
+This view requires:
 
 * BUTTON://DRINKS
 * BUTTON://DRINKS
@@ -199,6 +219,8 @@
 **Settings View**
 
 * Description:
+
+This view requires:
 
 * BUTTON:
 * BUTTON:
@@ -215,6 +237,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -230,8 +254,9 @@
 
 **Purchase History View**
 
-
 * Description:
+
+This view requires:
 
 * BUTTON:
 * BUTTON:
@@ -249,6 +274,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -264,6 +291,8 @@
 
 
 * Description:
+
+This view requires:
 
 * TEXT:
 * TEXT:
@@ -283,6 +312,8 @@
 
 * Description:
 
+This view requires:
+
 * TEXT:
 * TEXT:
 * TEXT:
@@ -293,6 +324,8 @@
 
 
 * Description:
+
+This view requires:
 
 * BUTTON:
 * BUTTON:
@@ -309,6 +342,8 @@
 
 * Description:
 
+This view requires:
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -320,6 +355,8 @@
 
 
 * Description:
+
+This view requires:
 
 * WIDGET:
 * BUTTON:

@@ -29,13 +29,26 @@
 **VIEWS SECTION**
 
 
-**Login Page:**
+**Login View:**
 
+Description: The login view will contain a username and password text box to collect the users unique data and a login button to login in the application. 
 
+TEXT: Password
+TEXT: Username
+BUTTON: Login 
 
 --------------------------------------------------------------
 
-**Sign Up Page**
+**Sign Up View**
+
+Description: The sign up view will contain a first name, last name, email, and password text field. As well as a "accept terms" to accept legal terms button, and a "create account" creates account button.  
+
+TEXT: First name 
+TEXT: Last name
+TEXT: Email
+TEXT: Password
+BUTTON: Accept terms
+BUTTON: Create account
 
 
 

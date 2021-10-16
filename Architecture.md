@@ -57,24 +57,42 @@
 
 **Welcome View**
 
-BUTTON:
-BUTTON:
-BUTTON:
-BUTTON:
+
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* WIDGET:
 --------------------------------------------------------------
 
-**Inbox Page View**
+**Inbox View**
 
 
 * Description:
+* BUTTON: //message a button?
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
 --------------------------------------------------------------
 
-**Pay / Wallet View**
+**Wallet View**
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Menu View**
@@ -82,12 +100,39 @@ BUTTON:
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* SCROLL DOWN: //CHECK TO SEE IF WIDGET
 --------------------------------------------------------------
 
-**Menu: Customize Your Drink View**
+**Customize Your Drink View**
 
 
 * Description:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* DROP DOWN:
+* DROP DOWN: 
+* DROP DOWN: 
 --------------------------------------------------------------
 
 
@@ -95,6 +140,16 @@ BUTTON:
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
 --------------------------------------------------------------
 
 **Payment View:**
@@ -102,68 +157,176 @@ BUTTON:
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON://REWARDS
+* BUTTON://PAYMENT
 --------------------------------------------------------------
 
 **Checkout View:**
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Saved Orders View**
 
 * Description:
+
+* BUTTON://DRINKS
+* BUTTON://DRINKS
+* BUTTON://DRINKS
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 **Settings View**
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Account View**
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Purchase History View**
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Payment Plans View**
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Profile View**
 
 
 * Description:
+
+* TEXT:
+* TEXT:
+* TEXT:
+* TEXT:
+* TEXT:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Change Password View**
 
 
 * Description:
+
+* TEXT:
+* TEXT:
+* TEXT:
+//WHY IS THERE NO BUTTON TO SAVE??????
 --------------------------------------------------------------
 
 **Support View**
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+
 --------------------------------------------------------------
 
 **Promotions View**
 
 
 * Description:
+
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
 --------------------------------------------------------------
 
 **Rewards View**
 
 
 * Description:
+
+* WIDGET:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
+* BUTTON:
 --------------------------------------------------------------
 
 

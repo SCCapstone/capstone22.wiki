@@ -33,9 +33,9 @@
 
 Description: The login view will contain a username and password text box to collect the users unique data and a login button to login in the application. 
 
-TEXT: Password
-TEXT: Username
-BUTTON: Login 
+* TEXT: Password
+* TEXT: Username
+* BUTTON: Login 
 
 --------------------------------------------------------------
 
@@ -43,125 +43,123 @@ BUTTON: Login
 
 Description: The sign up view will contain a first name, last name, email, and password text field. As well as a "accept terms" to accept legal terms button, and a "create account" creates account button.  
 
-TEXT: First name 
-TEXT: Last name
-TEXT: Email
-TEXT: Password
-BUTTON: Accept terms
-BUTTON: Create account
+* TEXT: First name 
+* TEXT: Last name
+* TEXT: Email
+* TEXT: Password
+* BUTTON: Accept terms
+* BUTTON: Create account
 
 
 
 
 --------------------------------------------------------------
 
-**Home Page:**
+**Home Page View**
 
 
-
-
-
+Description:
 --------------------------------------------------------------
 
-**Inbox Page**
+**Inbox Page View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Pay / Wallet**
+**Pay / Wallet View**
 
 
-
+Description: 
 --------------------------------------------------------------
 
-**Menu**
+**Menu View**
 
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Menu Page: Customize your drink**
+**Menu: Customize Your Drink View**
 
 
-
+Description:
 --------------------------------------------------------------
 
 
-**Nutrition Page**
+**Nutrition View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Payment Page:**
+**Payment View:**
 
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Checkout Page:**
+**Checkout View:**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Saved Orders**
+**Saved Orders View**
 
-
+Description:
 --------------------------------------------------------------
-**Settings**
+**Settings View**
 
-
---------------------------------------------------------------
-
-**Account**
-
-
+Description:
 --------------------------------------------------------------
 
-**Purchase History**
+**Account View**
+
+Description:
+--------------------------------------------------------------
+
+**Purchase History View**
 
 .
-
+Description:
 --------------------------------------------------------------
 
-**Payment Plans**
+**Payment Plans View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Profile**
+**Profile View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Change Password**
+**Change Password View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Support**
+**Support View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Promotions**
+**Promotions View**
 
 
-
+Description:
 --------------------------------------------------------------
 
-**Rewards**
+**Rewards View**
 
 
-
+Description:
 --------------------------------------------------------------
 
 

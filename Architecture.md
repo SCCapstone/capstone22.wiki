@@ -55,8 +55,12 @@
 
 --------------------------------------------------------------
 
-**Home Page View**
+**Welcome View**
 
+BUTTON:
+BUTTON:
+BUTTON:
+BUTTON:
 
 * Description:
 --------------------------------------------------------------
@@ -129,13 +133,13 @@
 **Payment Plans View**
 
 
-Description:
+* Description:
 --------------------------------------------------------------
 
 **Profile View**
 
 
-Description:
+* Description:
 --------------------------------------------------------------
 
 **Change Password View**

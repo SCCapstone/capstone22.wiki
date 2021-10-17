@@ -23,12 +23,12 @@
 * User database: int userID, String username, String password, ArrayList<Order> historyOrders, int rewardPoints, ArrayList<Payments> payments
 * Store database: int storeID, String storeName, String location, String phoneNumber, ArrayList<String> supplyShortages
 
-
+--------------------------------------------------------------
 
 
 **MODEL SECTION**
 
-
+--------------------------------------------------------------
 
 **VIEWS SECTION**
 
@@ -42,7 +42,7 @@
 
 This view requires:
 
-N/A
+* N/A
 --------------------------------------------------------------
 
 **Login View:**
@@ -59,45 +59,152 @@ This view requires:
 
 --------------------------------------------------------------
 
-
+**Sign Up View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 58 24 PM" src="https://user-images.githubusercontent.com/55643633/137646818-25ad6778-a874-454f-b169-b5f560956667.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
 
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 44 PM" src="https://user-images.githubusercontent.com/55643633/137646823-fa4981e0-eaf2-4282-80f2-a1348327abe4.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 54 PM" src="https://user-images.githubusercontent.com/55643633/137646824-d24f399c-173a-41e9-bb0b-c89d37bdf87c.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 04 PM" src="https://user-images.githubusercontent.com/55643633/137646825-3f5527c3-06c3-4226-bd94-65034ce6d1a9.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">
+
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 14 PM" src="https://user-images.githubusercontent.com/55643633/137646832-fae761bf-99d0-4c0d-ab5e-9c2e26b1b9e2.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 22 PM" src="https://user-images.githubusercontent.com/55643633/137646833-ab43d8ba-f78e-4173-a3e7-9cee08043b18.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img height="400" alt="Screen Shot 2021-10-17 at 6 01 31 PM" src="https://user-images.githubusercontent.com/55643633/137646834-b632c389-1900-4107-8e52-50b55ec75f6b.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 50 PM" src="https://user-images.githubusercontent.com/55643633/137646837-f322a40b-eaf3-428d-940b-dea54aa75f98.png">
 
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 
 
 

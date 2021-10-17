@@ -439,14 +439,27 @@ Description:
 This view requires:
 
 --------------------------------------------------------------
+**Payment Plans Header View**
 
-<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 14 PM" src="https://user-images.githubusercontent.com/55643633/137646832-fae761bf-99d0-4c0d-ab5e-9c2e26b1b9e2.png">
+<img height="400" alt="Screen Shot 2021-10-17 at 7 56 10 PM" src="https://user-images.githubusercontent.com/55643633/137649635-47f3cbcd-ffe9-4d45-bd98-3076861070fd.png">
 
 Description: 
 
 This view requires:
 
 --------------------------------------------------------------
+
+**Wallet Pay Plans View **
+
+<img height="400" alt="Screen Shot 2021-10-17 at 7 56 10 PM" src="https://user-images.githubusercontent.com/55643633/137649635-47f3cbcd-ffe9-4d45-bd98-3076861070fd.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Profile Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 22 PM" src="https://user-images.githubusercontent.com/55643633/137646833-ab43d8ba-f78e-4173-a3e7-9cee08043b18.png">
 
@@ -456,6 +469,18 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Profile View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 22 PM" src="https://user-images.githubusercontent.com/55643633/137646833-ab43d8ba-f78e-4173-a3e7-9cee08043b18.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Change Password Header View**
+
 <img height="400" alt="Screen Shot 2021-10-17 at 6 01 31 PM" src="https://user-images.githubusercontent.com/55643633/137646834-b632c389-1900-4107-8e52-50b55ec75f6b.png">
 
 Description: 
@@ -463,6 +488,18 @@ Description:
 This view requires:
 
 --------------------------------------------------------------
+
+**Change Password View**
+
+<img height="400" alt="Screen Shot 2021-10-17 at 6 01 31 PM" src="https://user-images.githubusercontent.com/55643633/137646834-b632c389-1900-4107-8e52-50b55ec75f6b.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Support Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
 
@@ -472,6 +509,18 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Support View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Promotions Header View**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 50 PM" src="https://user-images.githubusercontent.com/55643633/137646837-f322a40b-eaf3-428d-940b-dea54aa75f98.png">
 
 Description: 
@@ -480,7 +529,43 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Promotions View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 50 PM" src="https://user-images.githubusercontent.com/55643633/137646837-f322a40b-eaf3-428d-940b-dea54aa75f98.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Rewards Header View**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
+Description: 
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Home Footer View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
+Description: 
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Rewards View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
+Description: 
+
 Description: 
 
 This view requires:

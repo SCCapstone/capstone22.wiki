@@ -33,7 +33,21 @@
 **VIEWS SECTION**
 
 
+
+**Header View**
+
+<img height="400" alt="Screen Shot 2021-10-17 at 5 58 11 PM" src="https://user-images.githubusercontent.com/55643633/137646816-480717d9-5dae-4ca4-b531-67399be3af96.png">
+
+* Description: The header view will contain the image background with the written text "Carolina Coffee".
+
+This view requires:
+
+N/A
+--------------------------------------------------------------
+
 **Login View:**
+
+<img height="400" alt="Screen Shot 2021-10-17 at 5 58 11 PM" src="https://user-images.githubusercontent.com/55643633/137646816-480717d9-5dae-4ca4-b531-67399be3af96.png">
 
 * Description: The login view will contain a username and password text box to collect the users unique data and a login button to login in the application. 
 
@@ -45,7 +59,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-<img height="400" alt="Screen Shot 2021-10-17 at 5 58 11 PM" src="https://user-images.githubusercontent.com/55643633/137646816-480717d9-5dae-4ca4-b531-67399be3af96.png">
+
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 58 24 PM" src="https://user-images.githubusercontent.com/55643633/137646818-25ad6778-a874-454f-b169-b5f560956667.png">
 

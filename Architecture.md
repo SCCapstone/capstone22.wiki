@@ -1,6 +1,6 @@
 **1. List all the languages/frameworks/libraries/services/APIs you plan to use.**
 
-* This will be a native Android app written in Kotlin, using the android.graphics library, using firebase real-time database for cloud data, and firebase authentication for user accounts.
+* This will be a native Android app written in java, using the android.graphics library, using firebase real-time database for cloud data, and firebase authentication for user accounts.
 
 **2. What package/build manager will you use?**
 

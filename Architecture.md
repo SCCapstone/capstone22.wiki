@@ -20,8 +20,8 @@
 
 **6. If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.
 
-* User database:
-| username | password |
+* User database: int userID, String username, String password, ArrayList<Order> historyOrders, int rewardPoints, ArrayList<Payments> payments
+* Store database: int storeID, String storeName, String location, String phoneNumber, ArrayList<String> supplyShortages
 
 
 

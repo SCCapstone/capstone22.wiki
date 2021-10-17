@@ -8,7 +8,7 @@
 
 **3. Release: How will you create and deliver a binary to testers? The testers include us (the teachers of this class, when we grade your app). You must deliver a simple to install app: double-click to install.**
 
-* We will build the APK and publish on Github - the user can install the app from github.
+* We will build the APK and publish on Github - the testers can install the app from github.
 
 **4. Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development? If so, explain.**
 

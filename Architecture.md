@@ -45,334 +45,46 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Sign Up View**
+<img height="400" alt="Screen Shot 2021-10-17 at 5 58 11 PM" src="https://user-images.githubusercontent.com/55643633/137646816-480717d9-5dae-4ca4-b531-67399be3af96.png">
 
-* Description: The sign up view will contain a first name, last name, email, and password text field. As well as a "accept terms" to accept legal terms button, and a "create account" creates account button.  
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 58 24 PM" src="https://user-images.githubusercontent.com/55643633/137646818-25ad6778-a874-454f-b169-b5f560956667.png">
 
-This view requires:
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
 
-* TEXT: First name 
-* TEXT: Last name
-* TEXT: Email
-* TEXT: Password
-* BUTTON: Accept terms
-* BUTTON: Create account
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 44 PM" src="https://user-images.githubusercontent.com/55643633/137646823-fa4981e0-eaf2-4282-80f2-a1348327abe4.png">
 
---------------------------------------------------------------
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 54 PM" src="https://user-images.githubusercontent.com/55643633/137646824-d24f399c-173a-41e9-bb0b-c89d37bdf87c.png">
 
-**Welcome View**
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 04 PM" src="https://user-images.githubusercontent.com/55643633/137646825-3f5527c3-06c3-4226-bd94-65034ce6d1a9.png">
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
 
-* Description: The welcome view is where it will contain two sub views which are awards and promotion views. 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-This view requires:
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* WIDGET:
---------------------------------------------------------------
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">
 
-**Inbox View**
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 14 PM" src="https://user-images.githubusercontent.com/55643633/137646832-fae761bf-99d0-4c0d-ab5e-9c2e26b1b9e2.png">
 
-This view requires: The inbox view is where it will contain the electronic mail of the account holder.
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 22 PM" src="https://user-images.githubusercontent.com/55643633/137646833-ab43d8ba-f78e-4173-a3e7-9cee08043b18.png">
 
-* Description:
-* BUTTON: //message a button?
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
---------------------------------------------------------------
+<img height="400" alt="Screen Shot 2021-10-17 at 6 01 31 PM" src="https://user-images.githubusercontent.com/55643633/137646834-b632c389-1900-4107-8e52-50b55ec75f6b.png">
 
-**Wallet View**
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 50 PM" src="https://user-images.githubusercontent.com/55643633/137646837-f322a40b-eaf3-428d-940b-dea54aa75f98.png">
 
-* Description: The wallet view is where it will contain a QR code for the user to scan. 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
 
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Menu View**
-
-
-
-* Description: The menu view is where it will contain a list of items that the user may select from.***
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* SCROLL DOWN: //CHECK TO SEE IF WIDGET
---------------------------------------------------------------
-
-**Customize Your Drink View**
-
-* Description: The customize our drink view is where it will contain the drink modification options buttons: temperature(cold or hot), type(decaf or caffeinated), size(short, tall, and grande), and additional options drop down tabs will have the following: cream(milk, fat free milk, half & half, almond milk, and soy milk), sugar(Splenda, sugar, syrup, honey, and low), and add-ins(nutmeg, cinnamon, and pumpkin spice).
-
-This view requires: 
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* DROP DOWN:
-* DROP DOWN: 
-* DROP DOWN: 
---------------------------------------------------------------
-
-
-**Nutrition View**
-
-
-* Description: The nutrition view is where it will contain the nutritional facts for the items selected. 
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
---------------------------------------------------------------
-
-**Payment View:**
-
-
-
-* Description: The payment view is where the user can select payment methods(card or rewards), add a payment method, review items selected, add more items if the order is not complete, and review the total after tax of the items selected. 
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON://REWARDS
-* BUTTON://PAYMENT
---------------------------------------------------------------
-
-**Checkout View:**
-
-
-* Description: The checkout view is where the user can view following: items selected, subtotal, tax, total and place order button. 
-
-This view requires: This
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Saved Orders View**
-
-* Description:
-
-This view requires:
-
-* BUTTON://DRINKS
-* BUTTON://DRINKS
-* BUTTON://DRINKS
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-**Settings View**
-
-* Description: The saved orders view is where the user can review previous orders that where placed and a details button for selected favorites. 
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Account View**
-
-* Description:
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Purchase History View**
-
-* Description:
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Payment Plans View**
-
-
-* Description: The payment plans view is where payment methods can be added(PayPal and card) as well as gift card purchases. 
-
-********* review contact button
-
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Profile View**
-
-
-* Description: The profile view is where the user unique personal data is store and where it can be changed by hitting the edit button. 
-
-This view requires:
-
-* TEXT:
-* TEXT:
-* TEXT:
-* TEXT:
-* TEXT:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Change Password View**
-
-
-* Description: The change password view is where the user can change there current password. 
-
-This view requires:
-
-* TEXT:
-* TEXT:
-* TEXT:
-//WHY IS THERE NO BUTTON TO SAVE??????
---------------------------------------------------------------
-
-**Support View**
-
-
-* Description: The support view is where the following query buttons are listed: FAQ's, Rate Us, and Contact Us.
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-
---------------------------------------------------------------
-
-**Promotions View**
-
-
-* Description: The promotions view is where the promotional offers will be listed if any and a details button for specific details of that promotion. 
-
-This view requires:
-
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
---------------------------------------------------------------
-
-**Rewards View**
-
-
-* Description:
-
-This view requires: The rewards view is where it will contain the points collected from previous purchases, item awarded and a details button for the awarded item. 
-
-* WIDGET:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
-* BUTTON:
---------------------------------------------------------------
 
 
 

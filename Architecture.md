@@ -268,6 +268,9 @@ This view requires:
 * BUTTON: account
 
 --------------------------------------------------------------
+
+**Customize Your Drink View**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 44 PM" src="https://user-images.githubusercontent.com/55643633/137646823-fa4981e0-eaf2-4282-80f2-a1348327abe4.png">
 
 Description: 
@@ -276,13 +279,18 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Nutrition**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 54 PM" src="https://user-images.githubusercontent.com/55643633/137646824-d24f399c-173a-41e9-bb0b-c89d37bdf87c.png">
 
 Description: 
 
 This view requires:
 
+* BUTTON: Back
 --------------------------------------------------------------
+
+**Payment Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 04 PM" src="https://user-images.githubusercontent.com/55643633/137646825-3f5527c3-06c3-4226-bd94-65034ce6d1a9.png">
 
@@ -292,6 +300,18 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Payment View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 04 PM" src="https://user-images.githubusercontent.com/55643633/137646825-3f5527c3-06c3-4226-bd94-65034ce6d1a9.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Checkout Header View**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
 Description: 
@@ -299,6 +319,18 @@ Description:
 This view requires:
 
 --------------------------------------------------------------
+
+**Checkout View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Saved Orders Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
 
@@ -308,6 +340,18 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Saved Orders View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Settings Header View **
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
 Description: 
@@ -316,6 +360,25 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Settings Header View **
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Settings View **
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
 

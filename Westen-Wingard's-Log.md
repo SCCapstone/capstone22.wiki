@@ -12,6 +12,7 @@
  **Week of 10/24/2021**
 
  **Week of 10/17/2021**
+This week I have created the UML chart using lucidcharts where we can all access it and work on it together at the same time. We met over discord and finalized what methods we should use for each class.
 
  **Week of 10/10/2021**
 This week I created my research milestone with Android studio and created my video of me going over my demo app. I also added 1.1-1.4 and Christopher an I did all of section threes requirements. We met as a group throughout the week to get everything done.

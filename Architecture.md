@@ -101,27 +101,38 @@ This view requires:
 --------------------------------------------------------------
 **Rewards Points View**
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
 
-* Description: 
+* Description: The rewards points view contains a button represented as a meter of accumulated points earned to receive free items.
 
 This view requires:
+
+BUTTON: Coffee points meter
 
 --------------------------------------------------------------
 **Promotions View**
 
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
 
-* Description: 
+* Description: The promotions view will contain a image of a promotional item, its description and a button to view the promotions details. 
 
 This view requires:
+
+BUTTON: Details 
 
 --------------------------------------------------------------
 **Home Footer**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
 
-* Description: 
+* Description: The home footer view will contain four base buttons listed: home(takes user to welcome screen), pay(takes user to wallet), order(takes user to menu), account(takes user to profile). 
 
 This view requires:
+
+BUTTON: home
+BUTTON: pay
+BUTTON: order
+BUTTON: account
 
 --------------------------------------------------------------
 

@@ -63,7 +63,7 @@ This view requires:
 
 
 
-* Description:
+* Description: The welcome view is where it will contain two sub views which are awards and promotion views. 
 
 This view requires:
 
@@ -79,7 +79,7 @@ This view requires:
 
 **Inbox View**
 
-This view requires:
+This view requires: The inbox view is where it will contain the electronic mail of the account holder.
 
 * Description:
 * BUTTON: //message a button?
@@ -93,7 +93,7 @@ This view requires:
 **Wallet View**
 
 
-* Description:
+* Description: The wallet view is where it will contain a QR code for the user to scan. 
 
 This view requires:
 
@@ -108,7 +108,7 @@ This view requires:
 
 
 
-* Description:
+* Description: The menu view is where it will contain a list of items that the user may select from.***
 
 This view requires:
 
@@ -126,9 +126,10 @@ This view requires:
 
 **Customize Your Drink View**
 
-This view requires:
+* Description: The customize our drink view is where it will contain the drink modification options buttons: temperature(cold or hot), type(decaf or caffeinated), size(short, tall, and grande), and additional options drop down tabs will have the following: cream(milk, fat free milk, half & half, almond milk, and soy milk), sugar(Splenda, sugar, syrup, honey, and low), and add-ins(nutmeg, cinnamon, and pumpkin spice).
 
-* Description:
+This view requires: 
+
 * BUTTON:
 * BUTTON:
 * BUTTON:
@@ -151,7 +152,7 @@ This view requires:
 **Nutrition View**
 
 
-* Description:
+* Description: The nutrition view is where it will contain the nutritional facts for the items selected. 
 
 This view requires:
 
@@ -170,7 +171,7 @@ This view requires:
 
 
 
-* Description:
+* Description: The payment view is where the user can select payment methods(card or rewards), add a payment method, review items selected, add more items if the order is not complete, and review the total after tax of the items selected. 
 
 This view requires:
 
@@ -188,9 +189,9 @@ This view requires:
 **Checkout View:**
 
 
-* Description:
+* Description: The checkout view is where the user can view following: items selected, subtotal, tax, total and place order button. 
 
-This view requires:
+This view requires: This
 
 * BUTTON:
 * BUTTON:
@@ -218,7 +219,7 @@ This view requires:
 --------------------------------------------------------------
 **Settings View**
 
-* Description:
+* Description: The saved orders view is where the user can review previous orders that where placed and a details button for selected favorites. 
 
 This view requires:
 

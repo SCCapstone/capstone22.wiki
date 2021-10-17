@@ -135,20 +135,79 @@ This view requires:
 * BUTTON: account
 
 --------------------------------------------------------------
+**Inbox Header View **
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
 
-Description: 
+Description: The inbox header view will contain the image text background with the written text "Inbox" and "We'll keep you up to date".
 
 This view requires:
+
+* N/A
 
 --------------------------------------------------------------
 
-<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
+**Inbox View **
 
-Description: 
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
+
+Description: The inbox view will contain user electronic mail and a details button to review the details of the mail received. 
 
 This view requires:
+
+* BUTTON: Details
+
+--------------------------------------------------------------
+
+**Account Footer View **
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
+
+* Description: The account footer view will contain four base buttons listed: home(takes user to welcome screen), pay(takes user to wallet), order(takes user to menu), account(takes user to profile). 
+
+This view requires:
+
+* BUTTON: home
+* BUTTON: pay
+* BUTTON: order
+* BUTTON: account
+
+--------------------------------------------------------------
+
+**Wallet Header View **
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
+
+Description: The wallet header view will contain the text image "Wallet" and "Scan & Pay".
+
+This view requires:
+
+* N/A
+
+--------------------------------------------------------------
+
+**Wallet View **
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
+
+Description: The wallet view will contain a QR code to be scanned that will be linked to the wallet. 
+
+This view requires:
+
+* N/A
+
+--------------------------------------------------------------
+
+**Pay Footer View**
+
+* Description: The pay footer view will contain four base buttons listed: home(takes user to welcome screen), pay(takes user to wallet), order(takes user to menu), account(takes user to profile). 
+
+This view requires:
+
+* BUTTON: home
+* BUTTON: pay
+* BUTTON: order
+* BUTTON: account
 
 --------------------------------------------------------------
 

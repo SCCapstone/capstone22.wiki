@@ -67,12 +67,12 @@ This view requires:
 
 This view requires:
 
-TEXT: First name
-TEXT: Last name
-TEXT: Email
-TEXT: Password
-BUTTON: I accept the Terms of Use
-BUTTON: Create Account
+* TEXT: First name
+* TEXT: Last name
+* TEXT: Email
+* TEXT: Password
+* BUTTON: I accept the Terms of Use
+* BUTTON: Create Account
 
 --------------------------------------------------------------
 
@@ -95,8 +95,8 @@ This view requires:
 
 This view requires:
 
- BUTTON: Inbox
- BUTTON: Saved
+* BUTTON: Inbox
+* BUTTON: Saved
 
 --------------------------------------------------------------
 **Rewards Points View**
@@ -107,7 +107,7 @@ This view requires:
 
 This view requires:
 
-BUTTON: Coffee points meter
+* BUTTON: Coffee points meter
 
 --------------------------------------------------------------
 **Promotions View**
@@ -118,7 +118,7 @@ BUTTON: Coffee points meter
 
 This view requires:
 
-BUTTON: Details 
+* BUTTON: Details 
 
 --------------------------------------------------------------
 **Home Footer**
@@ -129,10 +129,10 @@ BUTTON: Details
 
 This view requires:
 
-BUTTON: home
-BUTTON: pay
-BUTTON: order
-BUTTON: account
+* BUTTON: home
+* BUTTON: pay
+* BUTTON: order
+* BUTTON: account
 
 --------------------------------------------------------------
 

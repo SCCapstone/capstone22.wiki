@@ -369,11 +369,72 @@ Description:
 This view requires:
 
 --------------------------------------------------------------
+
+**Account Header View**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
+Description: 
 
+This view requires:
+
+--------------------------------------------------------------
+
+**Profile Information View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**History View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Payment Plans View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+**Account View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+Purchase History Header View
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
+
+Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+
+Purchase History View
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
+
+Description: 
 
 This view requires:
 

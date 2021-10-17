@@ -273,7 +273,10 @@ This view requires:
 **Payment Plans View**
 
 
-* Description:
+* Description: The payment plans view is where payment methods can be added(PayPal and card) as well as gift card purchases. 
+
+********* review contact button
+
 
 This view requires:
 
@@ -291,7 +294,7 @@ This view requires:
 **Profile View**
 
 
-* Description:
+* Description: The profile view is where the user unique personal data is store and where it can be changed by hitting the edit button. 
 
 This view requires:
 
@@ -311,7 +314,7 @@ This view requires:
 **Change Password View**
 
 
-* Description:
+* Description: The change password view is where the user can change there current password. 
 
 This view requires:
 
@@ -324,7 +327,7 @@ This view requires:
 **Support View**
 
 
-* Description:
+* Description: The support view is where the following query buttons are listed: FAQ's, Rate Us, and Contact Us.
 
 This view requires:
 
@@ -341,7 +344,7 @@ This view requires:
 **Promotions View**
 
 
-* Description:
+* Description: The promotions view is where the promotional offers will be listed if any and a details button for specific details of that promotion. 
 
 This view requires:
 
@@ -357,7 +360,7 @@ This view requires:
 
 * Description:
 
-This view requires:
+This view requires: The rewards view is where it will contain the points collected from previous purchases, item awarded and a details button for the awarded item. 
 
 * WIDGET:
 * BUTTON:

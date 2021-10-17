@@ -211,15 +211,63 @@ This view requires:
 
 --------------------------------------------------------------
 
+**Menu Header View **
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
 
 
-Description: 
+Description: The menu header view will contain a image text "Menu" and "Customize your drink".
 
 This view requires:
 
+* N/A
+
 --------------------------------------------------------------
 
+**Menu Navigator View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
+
+
+Description: The menu navigator view will contain four buttons: Menu(takes user to menu), Featured(takes user to promotions), previous(takes user to previous page), and favorites(takes user to order history). 
+
+This view requires:
+
+* BUTTON: Menu
+* BUTTON: Featured
+* BUTTON: Previous
+* BUTTON: Favorites 
+
+--------------------------------------------------------------
+
+**Menu View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
+
+
+Description: The menu view will contain current items that user may select from to begin their order and a nutrition button to direct the user to the nutrition page. 
+
+This view requires:
+
+SCROLL VIEW: Listed items act as independent buttons. 
+BUTTON: Nutrition
+
+--------------------------------------------------------------
+
+**Order Footer View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
+
+* Description: The order footer view will contain four base buttons listed: home(takes user to welcome screen), pay(takes user to wallet), order(takes user to menu), account(takes user to profile). 
+
+This view requires:
+
+* BUTTON: home
+* BUTTON: pay
+* BUTTON: order
+* BUTTON: account
+
+--------------------------------------------------------------
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 44 PM" src="https://user-images.githubusercontent.com/55643633/137646823-fa4981e0-eaf2-4282-80f2-a1348327abe4.png">
 
 Description: 

@@ -38,7 +38,7 @@
 
 <img height="400" alt="Screen Shot 2021-10-17 at 5 58 11 PM" src="https://user-images.githubusercontent.com/55643633/137646816-480717d9-5dae-4ca4-b531-67399be3af96.png">
 
-* Description: The header view will contain the image background with the written text "Carolina Coffee".
+* Description: The header view will contain the image background with the written text "Carolina Coffee" and "make your morning your own".
 
 This view requires:
 
@@ -63,14 +63,63 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 58 24 PM" src="https://user-images.githubusercontent.com/55643633/137646818-25ad6778-a874-454f-b169-b5f560956667.png">
 
-Description: 
+* Description: The sign up view will contain fields: first name, last name, email, and password. This fields will be used to collect user data, and has two buttons "I accept Terms of Use" and "Create Account".
+
+This view requires:
+
+TEXT: First name
+TEXT: Last name
+TEXT: Email
+TEXT: Password
+BUTTON: I accept the Terms of Use
+BUTTON: Create Account
+
+--------------------------------------------------------------
+
+**Welcome Header View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
+
+* Description: The welcome header view contains the image text "Welcome to the Carolina Club!"
+
+This view requires:
+
+* N/A
+
+--------------------------------------------------------------
+**Welcome View**
+
+<img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
+
+* Description: The welcome view contains two buttons: Inbox and Saved 
+
+This view requires:
+
+ BUTTON: Inbox
+ BUTTON: Saved
+
+--------------------------------------------------------------
+**Rewards Points View**
+
+
+* Description: 
 
 This view requires:
 
 --------------------------------------------------------------
+**Promotions View**
+
+
+* Description: 
+
+This view requires:
+
+--------------------------------------------------------------
+**Home Footer**
+
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 58 34 PM" src="https://user-images.githubusercontent.com/55643633/137646819-517540ce-dd4c-4ebf-b88f-df4dab590adb.png">
 
-Description: 
+* Description: 
 
 This view requires:
 

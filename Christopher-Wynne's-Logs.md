@@ -14,6 +14,8 @@
 
  **Week of 10/17/2021**
 
+This week I worked on our group UML alongside my members, and on my own time I watched some videos and did some research on how to implement code towards how to create a Login inside our IDE for our app, and how Biometrics work in android studio.
+
  **Week of 10/10/2021**
 
 https://github.com/SCCapstone/research-milestone-WestDrop

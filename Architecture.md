@@ -342,7 +342,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
-* Description: The checkout header view will have image text background with the written text “Checkout” and “Review your Order”
+* Description: The checkout header view will have image text background with the written text “Checkout” and “Review your Order”.
 
 This view requires:
 * N/A
@@ -386,7 +386,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-* Description: The Settings Header View will have image text background with written text “Settings” and “Change your app settings”
+* Description: The Settings Header View will have image text background with written text “Settings” and “Change your app settings”.
 
 This view requires:
 * N/A
@@ -397,7 +397,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-* Description: The Setting View page contains four buttons listed: Location Services(takes user???), Biometrics(takes user???), Notification Settings(takes user??), About App(takes user??).
+* Description: The Setting View page contains four buttons listed: Location Services(enable or disable button), Biometrics(enable or disable button), Notification Settings(takes user notifications page), About App(takes user to about app page).
 
 This view requires:
 * BUTTON: Location Services
@@ -455,7 +455,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* Description: The Account View contains four buttons listed: Profile(takes user to profile page), Change Password(takes user to change password page), Customer Support(takes user????), Settings(takes user to Settings page).
+* Description: The Account View contains four buttons listed: Profile(takes user to profile page), Change Password(takes user to change password page), Customer Support(takes user to costumer support page), Settings(takes user to Settings page).
 
 This view requires:
 * BUTTON: Profile

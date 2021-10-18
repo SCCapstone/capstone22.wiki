@@ -37,7 +37,7 @@ Week of 10/24/2021
 
 Week of 10/17/2021
 
-Coordinated all meetings, designed all views images, uploaded all views images in wiki, completed structure for all views images. Assisted in various uml classes. Pushed all updates to wiki page regarding questions, and its structure. Closed all issues except those related to PoC milestone. 
+Coordinated all meetings, designed all views images, uploaded all views images in wiki, completed structure for all views images. Assisted in various uml classes. Pushed all updates to wiki page regarding questions, and its structure. Closed all issues except those related to PoC milestone. Created scrum for assigning roles and helped assist with assigning roles. 
 
 ***
 

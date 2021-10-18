@@ -18,7 +18,7 @@
 
 * Firebase
 
-**6. If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.
+**6. If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.**
 
 * User database: int userID, String username, String password, ArrayList<Order> historyOrders, int rewardPoints, ArrayList<Payments> payments
 * Store database: int storeID, String storeName, String location, String phoneNumber, ArrayList<String> supplyShortages
@@ -283,9 +283,9 @@ This view requires:
 * BUTTON: Short
 * BUTTON: Tall
 * BUTTON: Grande
-* BUTTON: Cream
-* BUTTON: Sugar
-* BUTTON: Add-ons
+* SCROLL DOWN: Cream
+* SCROLL DOWN: Sugar
+* SCROLL DOWN: Add-ins(Nutmeg, cinnamon)
 * BUTTON: Continue 
 * BUTTON: Nutrition  
 
@@ -625,7 +625,6 @@ This view requires:
 * Description: The rewards view will contain a button listed: Details(which will take the user to a screen to display and explain their acquired reward).
 
 This view requires:
-
 * BUTTON: Details
 
 --------------------------------------------------------------

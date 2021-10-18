@@ -249,8 +249,8 @@ Description: The menu view will contain current items that user may select from 
 
 This view requires:
 
-SCROLL VIEW: Listed items act as independent buttons. 
-BUTTON: Nutrition
+* SCROLL VIEW: Listed items act as independent buttons. 
+* BUTTON: Nutrition
 
 --------------------------------------------------------------
 

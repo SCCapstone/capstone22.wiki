@@ -147,7 +147,7 @@ This view requires:
 * BUTTON: account
 
 --------------------------------------------------------------
-**Inbox Header View **
+**Inbox Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
 
@@ -159,7 +159,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Inbox View **
+**Inbox View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
 
@@ -171,7 +171,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Account Footer View **
+**Account Footer View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 04 PM" src="https://user-images.githubusercontent.com/55643633/137646820-26c9a2d9-006c-4abc-a8c0-d52b7214ec58.png">
 
@@ -186,7 +186,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Wallet Header View **
+**Wallet Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
 
@@ -198,7 +198,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Wallet View **
+**Wallet View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 16 PM" src="https://user-images.githubusercontent.com/55643633/137646821-4066302f-17b8-442f-88d5-f7a20e1347e7.png">
 
@@ -223,7 +223,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Menu Header View **
+**Menu Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 31 PM" src="https://user-images.githubusercontent.com/55643633/137646822-8b512d13-d400-4000-8c4b-e1936693f174.png">
 
@@ -468,7 +468,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-Purchase History Header View
+**Purchase History Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">
 
@@ -479,7 +479,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-Purchase History View
+**Purchase History View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">
 
@@ -503,7 +503,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Wallet Pay Plans View **
+**Wallet Pay Plans View**
 
 <img height="400" alt="Screen Shot 2021-10-17 at 7 56 10 PM" src="https://user-images.githubusercontent.com/55643633/137649635-47f3cbcd-ffe9-4d45-bd98-3076861070fd.png">
 

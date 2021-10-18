@@ -309,7 +309,7 @@ This view requires:
 Description: The Payment header view will the image text background with the written text "Payment" and "Select your form of payment".
 
 This view requires:
-N/A
+* N/A
 
 --------------------------------------------------------------
 
@@ -330,10 +330,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
-* Description: 
+* Description: The checkout header view will have image text background with the written text “Checkout” and “Review your Order”
 
 This view requires:
-* 
+* N/A
 
 --------------------------------------------------------------
 
@@ -341,10 +341,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
-* Description: 
+* Description: The checkout view page will contain one button listed: Place Order(takes user to home page).
 
 This view requires:
-* 
+* BUTTON: Place Order
 
 --------------------------------------------------------------
 
@@ -352,10 +352,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
 
-* Description: 
+* Description: The Saved Orders Header View will have image text background with written text “Saved Orders” and “Order your favorites again!”.
 
 This view requires:
-* 
+* N/A
 
 --------------------------------------------------------------
 
@@ -363,10 +363,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
 
-* Description: 
+* Description: The Saved Orders View page will contain one button listed: Details(takes user to details page).
 
 This view requires:
-* 
+* BUTTON: Details
 
 --------------------------------------------------------------
 
@@ -374,10 +374,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-* Description: 
+* Description: The Settings Header View will have image text background with written text “Settings” and “Change your app settings”
 
 This view requires:
-* 
+* N/A
 
 --------------------------------------------------------------
 
@@ -385,10 +385,13 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-* Description: 
+* Description: The Setting View page contains four buttons listed: Location Services(takes user???), Biometrics(takes user???), Notification Settings(takes user??), About App(takes user??).
 
 This view requires:
-* 
+* BUTTON: Location Services
+* BUTTON:  Biometrics
+* BUTTON: Notifications Settings
+* BUTTON: About App
 
 --------------------------------------------------------------
 
@@ -396,10 +399,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* Description: 
+* Description: The Account Header View will have image text background with written text “Account” and “Your account details and more”.
 
 This view requires:
-* 
+* N/A
 
 --------------------------------------------------------------
 
@@ -407,10 +410,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* Description: 
+* Description: The Profile Information View will contain written text “Hi Emma Church!” and “EmmaChurch@gmail.com”.
 
 This view requires:
-* 
+* N/A
 
 --------------------------------------------------------------
 
@@ -418,10 +421,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* Description: 
+* Description: The History View portion contains image text “History” and “Track your order history and receipts” and it also contains one button listed: History(takes user to previous order page).
 
 This view requires:
-* 
+* BUTTON: History
 
 --------------------------------------------------------------
 
@@ -429,10 +432,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* Description: 
+* Description: The Payment Plans View contains image text “Payment Plans” and “Add/Remove a payment method” and it also contains one button listed: Payment Plans(takes user to payment plans page).
 
 This view requires:
-* 
+* BUTTON: Payment Plans
 
 --------------------------------------------------------------
 
@@ -440,16 +443,19 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-* Description: 
+* Description: The Account View contains four buttons listed: Profile(takes user to profile page), Change Password(takes user to change password page), Customer Support(takes user????), Settings(takes user to Settings page).
 
 This view requires:
-* 
+* BUTTON: Profile
+* BUTTON: Change Password
+* BUTTON: Customer Support
+* BUTTON: Settings
 
 --------------------------------------------------------------
 
 Purchase History Header View
 
-<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">
 
 * Description: The purchase history header view will contain written text "Purchase History" and "See your Past Orders".
 
@@ -460,7 +466,7 @@ This view requires:
 
 Purchase History View
 
-<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
+<img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">
 
 * Description: The purchase history view will contain custom listed buttons: (Recent Drink Purchased) with a picture of the item. For exmaple, there will be a button listed Water(Click on drink to have it added to the cart). Followed by the 3 most recently orders items/drinks will be a button listed Details(see a larger search history of past orders)
 
@@ -558,7 +564,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
 
-* Description: The support view will contain written text "Need help?" and i will have listed buttons: FAQs(take user to a facts page), Rate Us(takes the user to rate the app), and Contact us(a page to display the contact information for the shop).
+* Description: The support view will contain written text "Need help?" and i will have listed buttons: FAQs(take user to a facts page?????), Rate Us(takes the user to rate the app????), and Contact us(a page to display the contact information for the shop??????).
 
 This view requires:
 * BUTTON: FAQs

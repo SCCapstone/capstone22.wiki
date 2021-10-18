@@ -382,7 +382,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Settings Header View **
+** Settings Header View **
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
@@ -393,7 +393,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Settings View **
+** Settings View **
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 

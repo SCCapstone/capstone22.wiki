@@ -295,13 +295,13 @@ This view requires:
 * BUTTON: Short
 * BUTTON: Tall
 * BUTTON: Grande
-* SCROLL DOWN: option selected (cream), options actually available()
-* SCROLL DOWN: option selected (sugar), options actually available()
-* SCROLL DOWN: option selected (Default: Add-ins), options actually available(Nutmeg, cinnamon)
+* SCROLL DOWN: option selected (Default: cream), options actually available(2% milk, whole milk, non fat milk, almond milk, oat milk, soy milk, and coconut milk).
+* SCROLL DOWN: option selected (sugar), options actually available(classic syrup, caramel syrup, vanilla syrup, cinnamon dolce syrup, raspberry syrup, pumpkin spice syrup, mocha sauce, white mocha sauce, chi concentrate, sweet n low, equal, Splenda, and stevia).
+* SCROLL DOWN: option selected (Default: Add-ins), options actually available(whipped cream, caramel crunch topping, cookie crumble topping, cinnamon dolce, nutmeg, caramel drizzle, mocha drizzle, and white mocha drizzle).
 * BUTTON: Continue 
 * BUTTON: Nutrition  
 
-Note: Add-ins is a default set equal to no options selected.
+Note: Cream and Add-ins is a default set equal to no options selected.
 
 --------------------------------------------------------------
 --------------------------------------------------------------

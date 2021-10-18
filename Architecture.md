@@ -558,22 +558,25 @@ This view requires:
 **Rewards Header View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
-Description: 
 
-Description: 
+* Description: The rewards header view will display a text title of the rewards page.
 
 This view requires:
+* N/A
 
 --------------------------------------------------------------
 
 **Home Footer View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
-Description: +
 
-Description: 
-
+Description: The home footer view will contain four base buttons listed: home(takes user to welcome screen), pay(takes user to wallet), order(takes user to menu), account(takes user to profile).
 This view requires:
+
+BUTTON: home
+BUTTON: pay
+BUTTON: order
+BUTTON: account
 
 --------------------------------------------------------------
 
@@ -581,7 +584,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
 
-* Description: The rewards points view will contain display of the users currently accumulated reward points. The rewards view will contain a message and a button listed: Details(which will show the user details of their current award if they have one).
+* Description: The rewards view will contain a button listed: Details(which will take the user to a screen to display and explain their acquired reward).
 
 This view requires:
 

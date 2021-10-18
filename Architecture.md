@@ -330,9 +330,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -340,9 +341,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 14 PM" src="https://user-images.githubusercontent.com/55643633/137646827-e296e48a-ba68-48c7-a155-055fc940f942.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -350,9 +352,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -360,9 +363,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 22 PM" src="https://user-images.githubusercontent.com/55643633/137646828-aecdcf48-8763-48a4-aa62-dcedd857132f.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -370,9 +374,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -380,9 +385,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 38 PM" src="https://user-images.githubusercontent.com/55643633/137646829-fae7001b-9b82-4c2b-b577-a9076f2d0589.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -390,9 +396,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -400,9 +407,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -410,9 +418,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -420,9 +429,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -430,9 +440,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 52 PM" src="https://user-images.githubusercontent.com/55643633/137646830-e9753de0-b1f3-4dc3-a811-65d2ff41b379.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 
@@ -440,9 +451,13 @@ Purchase History Header View
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
 
-Description: 
+* Description: The purchase history view will contain custom listed buttons: (Recent Drink Purchased) with a picture of the item. For exmaple, there will be a button listed Water(Click on drink to have it added to the cart). Followed by the 3 most recently orders items/drinks will be a button listed Details(see a larger search history of past orders)
 
 This view requires:
+* BUTTON (Recent Drink 1)
+* BUTTON (Recent Drink 2)
+* BUTTON (Recent Drink 3)
+* BUTTON Details
 
 --------------------------------------------------------------
 
@@ -450,18 +465,20 @@ Purchase History View
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
 
-Description: 
+* Description: 
 
 This view requires:
+* 
 
 --------------------------------------------------------------
 **Payment Plans Header View**
 
 <img height="400" alt="Screen Shot 2021-10-17 at 7 56 10 PM" src="https://user-images.githubusercontent.com/55643633/137649635-47f3cbcd-ffe9-4d45-bd98-3076861070fd.png">
 
-Description: 
+* Description: The payment plans header view will contain written text "Payment Plans" and "Change your methods of payment".
 
 This view requires:
+* N/A
 
 --------------------------------------------------------------
 
@@ -469,9 +486,13 @@ This view requires:
 
 <img height="400" alt="Screen Shot 2021-10-17 at 7 56 10 PM" src="https://user-images.githubusercontent.com/55643633/137649635-47f3cbcd-ffe9-4d45-bd98-3076861070fd.png">
 
-Description: 
+* Description: The wallet pay plans view will contain 3 buttons listed: Add PayPal(lets the user add their PayPal account), Add a new card(lets user add a new debit/credit card), and Purchase Gift card(allows user to purchase a gift card). There will also be written text "Information" and "click on a payment plan to learn more about it", Followed by a listed button: Contact(allows user to contact store for assistance).
 
 This view requires:
+* BUTTON: Add PayPal
+* BUTTON: Add a new card
+* BUTTON: Purchase Gift Card
+* BUTTON: Contact
 
 --------------------------------------------------------------
 
@@ -579,18 +600,15 @@ This view requires:
 
 --------------------------------------------------------------
 
-**Home Footer View**
+** Rewards Points View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
 
-* Description: The home footer view will contain four base buttons listed: home(takes user to welcome screen), pay(takes user to wallet), order(takes user to menu), account(takes user to profile).
+* Description: The rewards points view will contain a display bar that has written text "(insert points here) Points collected!", followed by the display bar that shows the users progress of points collected. Followed by written text "You have enough points to redeem" or "you are (insert points here) away from your next redemption".
 
 This view requires:
 
-* BUTTON: home
-* BUTTON: pay
-* BUTTON: order
-* BUTTON: account
+* N/A
 
 --------------------------------------------------------------
 

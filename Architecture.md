@@ -486,10 +486,10 @@ This view requires:
 * Description: The purchase history view will contain custom listed buttons: (Recent Drink Purchased) with a picture of the item. For exmaple, there will be a button listed Water(Click on drink to have it added to the cart). Followed by the 3 most recently orders items/drinks will be a button listed Details(see a larger search history of past orders)
 
 This view requires:
-* BUTTON (Recent Drink 1)
-* BUTTON (Recent Drink 2)
-* BUTTON (Recent Drink 3)
-* BUTTON Details
+* BUTTON: (Recent Drink 1)
+* BUTTON: (Recent Drink 2)
+* BUTTON: (Recent Drink 3)
+* BUTTON: Details
 
 --------------------------------------------------------------
 **Payment Plans Header View**

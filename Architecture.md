@@ -28,6 +28,9 @@
 
 **MODEL SECTION**
 
+![CSCE 492](https://user-images.githubusercontent.com/59952634/137657970-c2131ff5-b53f-4364-8477-283e271d4d44.png)
+
+
 --------------------------------------------------------------
 
 **VIEWS SECTION**

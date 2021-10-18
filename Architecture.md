@@ -509,9 +509,10 @@ This view requires:
 
 <img height="400" alt="Screen Shot 2021-10-17 at 6 01 31 PM" src="https://user-images.githubusercontent.com/55643633/137646834-b632c389-1900-4107-8e52-50b55ec75f6b.png">
 
-Description: 
+* Description: The change password view will contain written text " New Password" and "Current password", followed fields, Current Password, New Password, Confirm Password. These fields will be used to collect user data and will have a button "Confirm Changes".
 
 This view requires:
+* BUTTON: Confirm Changes
 
 --------------------------------------------------------------
 
@@ -519,9 +520,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
 
-Description: 
+* Description: The support header view will contain written text "Support" and "Contact us!".
 
 This view requires:
+* N/A
 
 --------------------------------------------------------------
 
@@ -529,9 +531,12 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
 
-Description: 
+* Description: The support view will contain written text "Need help?" and i will have listed buttons: FAQs(take user to a facts page), Rate Us(takes the user to rate the app), and Contact us(a page to display the contact information for the shop).
 
 This view requires:
+* BUTTON: FAQs
+* BUTTON Rate Us
+* BUTTON: Contact Us
 
 --------------------------------------------------------------
 
@@ -539,9 +544,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 50 PM" src="https://user-images.githubusercontent.com/55643633/137646837-f322a40b-eaf3-428d-940b-dea54aa75f98.png">
 
-Description: 
+* Description: The promotions header view will display written text " Promotions" and "our current offers".
 
 This view requires:
+* N/A
 
 --------------------------------------------------------------
 
@@ -549,9 +555,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 50 PM" src="https://user-images.githubusercontent.com/55643633/137646837-f322a40b-eaf3-428d-940b-dea54aa75f98.png">
 
-Description: 
+* Description: The promotions view will display written text " you do not have any new offers at this time. Check back with us soon for more updates!" or "You have a new offer of: (insert promotional offer here) ". it will also have a button listed: Details (which will show the user details of the promotion).
 
 This view requires:
+* BUTTON: Details
 
 --------------------------------------------------------------
 
@@ -559,7 +566,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
 
-* Description: The rewards header view will display a written text "Rewards" and "Earn points for free items".+
+* Description: The rewards header view will display a written text "Rewards" and "Earn points for free items".
 
 This view requires:
 * N/A

@@ -451,13 +451,10 @@ Purchase History Header View
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
 
-* Description: The purchase history view will contain custom listed buttons: (Recent Drink Purchased) with a picture of the item. For exmaple, there will be a button listed Water(Click on drink to have it added to the cart). Followed by the 3 most recently orders items/drinks will be a button listed Details(see a larger search history of past orders)
+* Description: The purchase history header view will contain written text "Purchase History" and "See your Past Orders".
 
 This view requires:
-* BUTTON (Recent Drink 1)
-* BUTTON (Recent Drink 2)
-* BUTTON (Recent Drink 3)
-* BUTTON Details
+* N/A
 
 --------------------------------------------------------------
 
@@ -465,10 +462,13 @@ Purchase History View
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 03 PM" src="https://user-images.githubusercontent.com/55643633/137646831-a4998099-10f8-41f4-b3ef-f803db6fa7b8.png">Description: 
 
-* Description: 
+* Description: The purchase history view will contain custom listed buttons: (Recent Drink Purchased) with a picture of the item. For exmaple, there will be a button listed Water(Click on drink to have it added to the cart). Followed by the 3 most recently orders items/drinks will be a button listed Details(see a larger search history of past orders)
 
 This view requires:
-* 
+* BUTTON (Recent Drink 1)
+* BUTTON (Recent Drink 2)
+* BUTTON (Recent Drink 3)
+* BUTTON Details
 
 --------------------------------------------------------------
 **Payment Plans Header View**

@@ -621,7 +621,7 @@ This view requires:
 
 --------------------------------------------------------------
 
-** Rewards Points View**
+**Rewards Points View**
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
 

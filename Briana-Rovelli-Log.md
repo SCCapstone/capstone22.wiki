@@ -12,6 +12,7 @@
  **Week of 10/24/2021**
 
  **Week of 10/17/2021**
+- Worked on the Architecture milestone. I helped mostly with the UML, I created the Drink Modification system based on a Decorator design pattern and also helped with the other classes. I looked over the views portion of the assignment to make sure it was all correct.
 
  **Week of 10/10/2021**
 - Worked and finished the Research milestone. I made a simple application that takes text from the user inputs and makes it look like a character is saying it. (Note: I think that based on the deliverables in the Research milestone, my project should suffice, as it does take in user input and input it out in a unique way, but if mine was too simple, I'm very sorry.) I also worked on the User End portion of the Requirements milestone.

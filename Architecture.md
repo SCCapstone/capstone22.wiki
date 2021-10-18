@@ -273,9 +273,12 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 44 PM" src="https://user-images.githubusercontent.com/55643633/137646823-fa4981e0-eaf2-4282-80f2-a1348327abe4.png">
 
-Description: 
+* Description: 
 
 This view requires:
+* BUTTON:
+* BUTTON:
+* BUTTON:
 
 --------------------------------------------------------------
 

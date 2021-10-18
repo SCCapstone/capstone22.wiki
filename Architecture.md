@@ -6,19 +6,24 @@
 
 * Android Studio APK
 
-**3. Release: How will you create and deliver a binary to testers? The testers include us (the teachers of this class, when we grade your app). You must deliver a simple to install app: double-click to install.**
+**3. List what each person will work on.**
+
+* The link listed below will direct you to a scrum master where classes are assigned to each individual. 
+* https://trello.com/invite/b/Qr5arcIR/c4ff5011d67ae774488b05eee190f7b2/carolina-coffee
+
+**4. Release: How will you create and deliver a binary to testers? The testers include us (the teachers of this class, when we grade your app). You must deliver a simple to install app: double-click to install.**
 
 * We will build the APK and publish on Github - the testers can install the app from github.
 
-**4. Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development? If so, explain.**
+**5. Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development? If so, explain.**
 
 * Android Virtual Device - built in emulator from Android Studio
 
-**5. How will your app maintain state? in memory? or database? or both? Note this in your Model Classes.**
+**6. How will your app maintain state? in memory? or database? or both? Note this in your Model Classes.**
 
 * Firebase
 
-**6. If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.**
+**7. If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.**
 
 **List of common queries you expect will be needed. Do any of then need to join tables?**
 * Queries we will be using is to authenticate user account, reward points and update reward points, and payment methods.
@@ -571,7 +576,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 43 PM" src="https://user-images.githubusercontent.com/55643633/137646835-de831304-a823-4765-916d-6c7d900e3082.png">
 
-* Description: The support view will contain written text "Need help?" and i will have listed buttons: FAQs(take user to a facts page?????), Rate Us(takes the user to rate the app????), and Contact us(a page to display the contact information for the shop??????).
+* Description: The support view will contain written text "Need help?" and will have listed buttons: FAQs(take users to github repository FAQs's), Rate Us(takes the user github repsitory to rate the app), and Contact us(a page to the inbox).
 
 This view requires:
 * BUTTON: FAQs

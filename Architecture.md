@@ -20,7 +20,11 @@
 
 **6. If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.**
 
+**List of common queries you expect will be needed. Do any of then need to join tables?**
+* Queries we will be using is to authenticate user account, reward points and update reward points, and payment methods.
+
 * User database: int userID, String username, String password, ArrayList<Order> historyOrders, int rewardPoints, ArrayList<Payments> payments
+
 * Store database: int storeID, String storeName, String location, String phoneNumber, ArrayList<String> supplyShortages
 
 --------------------------------------------------------------

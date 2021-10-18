@@ -479,9 +479,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 22 PM" src="https://user-images.githubusercontent.com/55643633/137646833-ab43d8ba-f78e-4173-a3e7-9cee08043b18.png">
 
-Description: 
+* Description: The profile header view will contain written text "Profile" and "Your personal information".
 
 This view requires:
+* N/A
 
 --------------------------------------------------------------
 
@@ -489,9 +490,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 01 22 PM" src="https://user-images.githubusercontent.com/55643633/137646833-ab43d8ba-f78e-4173-a3e7-9cee08043b18.png">
 
-Description: 
+* Description: The profile view will contain a written text "Personal" and also fields of data previously collected from the user when they signed up for the account listed: Email, First Name, Last Name, Phone Number, and Birthday. There will also be a button listed: Edit(allows the user to edit their current information on their profile.
 
 This view requires:
+* BUTTON: Edit
 
 --------------------------------------------------------------
 
@@ -499,9 +501,10 @@ This view requires:
 
 <img height="400" alt="Screen Shot 2021-10-17 at 6 01 31 PM" src="https://user-images.githubusercontent.com/55643633/137646834-b632c389-1900-4107-8e52-50b55ec75f6b.png">
 
-Description: 
+* Description: The change password header view will contain written text "Change Password" and "Keep your account safe".
 
 This view requires:
+* N/A
 
 --------------------------------------------------------------
 
@@ -512,6 +515,9 @@ This view requires:
 * Description: The change password view will contain written text " New Password" and "Current password", followed fields, Current Password, New Password, Confirm Password. These fields will be used to collect user data and will have a button "Confirm Changes".
 
 This view requires:
+* TEXT: Current Password
+* TEXT: New Password
+* TEXT: Confirm Password
 * BUTTON: Confirm Changes
 
 --------------------------------------------------------------

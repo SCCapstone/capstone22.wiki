@@ -273,12 +273,21 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 44 PM" src="https://user-images.githubusercontent.com/55643633/137646823-fa4981e0-eaf2-4282-80f2-a1348327abe4.png">
 
-* Description: 
+* Description: The customize your drink view will contain 12 buttons listed: Select temperature(User selects "cold" or "hot"), select type(User selects "decaf" or "caffeinated"), select size(User selects "short" or "tall" or "grande"), additional options(user selects "cream" or "sugar" or "add ins"), continue(takes user to checkout), nutrition(takes user to nutrition page).  
 
 This view requires:
-* BUTTON:
-* BUTTON:
-* BUTTON:
+* BUTTON: Cold
+* BUTTON: Hot
+* BUTTON: Decaf
+* BUTTON: Caffeinated
+* BUTTON: Short
+* BUTTON: Tall
+* BUTTON: Grande
+* BUTTON: Cream
+* BUTTON: Sugar
+* BUTTON: Add-ons
+* BUTTON: Continue 
+* BUTTON: Nutrition  
 
 --------------------------------------------------------------
 
@@ -286,7 +295,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 5 59 54 PM" src="https://user-images.githubusercontent.com/55643633/137646824-d24f399c-173a-41e9-bb0b-c89d37bdf87c.png">
 
-Description: 
+Description: The nutrition page will contain one button listed: Back(takes user back to previous page).
 
 This view requires:
 
@@ -297,9 +306,10 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 04 PM" src="https://user-images.githubusercontent.com/55643633/137646825-3f5527c3-06c3-4226-bd94-65034ce6d1a9.png">
 
-Description: 
+Description: The Payment header view will the image text background with the written text "Payment" and "Select your form of payment".
 
 This view requires:
+N/A
 
 --------------------------------------------------------------
 
@@ -307,9 +317,12 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 00 04 PM" src="https://user-images.githubusercontent.com/55643633/137646825-3f5527c3-06c3-4226-bd94-65034ce6d1a9.png">
 
-Description: 
+Description: The Payment View page will contain three buttons listed: Add(takes user to payment plans page), Add(takes user to menu), continue(takes user to checkout page).
 
 This view requires:
+* BUTTON: Add
+* BUTTON: Add
+* BUTTON: Continue
 
 --------------------------------------------------------------
 

@@ -559,7 +559,7 @@ This view requires:
 
 <img  height="400" alt="Screen Shot 2021-10-17 at 6 02 01 PM" src="https://user-images.githubusercontent.com/55643633/137646838-4dd6ea9f-c1a1-4117-9e2b-f0db33c5e043.png">
 
-* Description: The rewards header view will display a text title of the rewards page.
+* Description: The rewards header view will display a written text "Rewards" and "Earn points for free items".+
 
 This view requires:
 * N/A

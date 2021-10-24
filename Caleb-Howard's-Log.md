@@ -33,7 +33,7 @@ Week of 10/24/2021
 
 
 ***
-
+Created app base classes, committed, pushed, and pulled as required, as well as made ready files for cloning. Included gitIgnore file. Completed and added branch 'ADD'  with modifications to readMe file and merged to 'MAIN' as required. Provide necessary instructions in designated communication channel to help implement and conduct cloning repository and merging. Resolved internal issue with colleague in regards to emulator issues and configuration. 
 
 Week of 10/17/2021
 

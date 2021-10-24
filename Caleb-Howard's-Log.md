@@ -31,7 +31,7 @@ Week of 10/31/2021
 
 Week of 10/24/2021
 
-Created app base classes, committed, pushed, and pulled as required, as well as made ready files for cloning. Included gitIgnore file. Completed and added branch 'ADD'  with modifications to readMe file and merged to 'MAIN' as required. Provide necessary instructions in designated communication channel to help implement and conduct cloning repository and merging. Resolved internal issue with colleague in regards to emulator issues and configuration.  
+Created app base classes, committed, pushed, and pulled as required, as well as made ready files for cloning. Included gitIgnore file. Completed and added branch 'ADD'  with modifications to readMe file and merged to 'MAIN' as required. Provide necessary instructions in designated communication channel to help implement and conduct cloning repository and merging. Resolved internal issue with colleague in regards to emulator issues and configuration.  Completed merge conflict requirement, link listed below for proof of concept: https://emailsc-my.sharepoint.com/:b:/r/personal/cphoward_email_uscb_edu/Documents/Merge_Conflict/Merge%20Conflict%20.pdf?csf=1&web=1&e=3hf6B8
 
 ***
 

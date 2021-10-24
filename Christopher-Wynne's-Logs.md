@@ -12,6 +12,8 @@
 
  **Week of 10/24/2021**
 
+This week I mostly just did what was required and getting with my group to ensure our github was functional and everyone could use it and work it well.
+
  **Week of 10/17/2021**
 
 This week I worked on our group UML alongside my members, and on my own time I watched some videos and did some research on how to implement code towards how to create a Login inside our IDE for our app, and how Biometrics work in android studio. I also worked on our teams Architecture page and filled in the "descriptions" and "This view requires" for several of the items. I also talked with my group and assigned myself some roles to code later.

@@ -12,7 +12,7 @@
 
  **Week of 10/24/2021**
 
-This week I mostly just did what was required and getting with my group to ensure our github was functional and everyone could use it and work it well.
+This week I mostly just did what was required and getting with my group to ensure our github was functional and everyone could use it and work it well. While I was working on the ReadMe file, I worked on merging and Branch2 by doing pull/merges, and I experienced a merge conflict with Briana and I resolved a merge conflict as well. I also added my name / email to the read me file for github and made sure my profile was set up properly.
 
  **Week of 10/17/2021**
 

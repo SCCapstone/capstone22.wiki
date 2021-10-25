@@ -10,6 +10,7 @@
  **Week of 10/31/2021**
 
  **Week of 10/24/2021**
+- Worked on the Source Control milestone. Set up everything to be able to commit and push from Android Studio directly. Edited the README.md to fit the project better.
 
  **Week of 10/17/2021**
 - Worked on the Architecture milestone. I helped mostly with the UML, I created the Drink Modification system based on a Decorator design pattern and also helped with the other classes. I looked over the views portion of the assignment to make sure it was all correct.

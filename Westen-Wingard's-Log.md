@@ -10,6 +10,7 @@
  **Week of 10/31/2021**
 
  **Week of 10/24/2021**
+This week I was able to get the program from the wiki and commit and push the readme. I also merged a conflict and we met to go over all of our requirements for the week.
 
  **Week of 10/17/2021**
 This week I have created the UML chart using lucidcharts where we can all access it and work on it together at the same time. We met over discord and finalized what methods we should use for each class. I also helped finished putting the description and buttons on the architecture wiki. Assigned roles for code.

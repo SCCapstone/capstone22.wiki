@@ -22,3 +22,5 @@ Possible attack vectors
 * Phishing
 * XSS Attacks
 * Man-in-the-middle Attacks
+
+Our protection plan's key items will be a successful encryption system that keeps user information safe from the moment it was entered into our application's database. In the case of compromised credentials, users will be able to change their account information by contacting support. Common usernames and passwords will also not be allowed during the sign-in portion in the application, and the user must make a password of suitable strength. Their payment information should be unable to be accessed directly for use outside the app because of the encryption. To avoid phishing, all important emails and messages will be sent using the Inbox page on the application that can only be sent messages from administrators. 

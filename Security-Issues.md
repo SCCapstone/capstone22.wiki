@@ -1,6 +1,6 @@
 **Identify sensitive information kept by your software. Explain how you plan to protect it.**
 
-User data collected:
+- User data collected:
 
 1. First 
 2. Last name 

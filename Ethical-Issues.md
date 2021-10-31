@@ -4,7 +4,7 @@ Are users' privacy expectations met by your software?
 
 Could the use of your software result in racial, gender, religious, or any other type of discrimination? How does your software try to mitigate this problem? 
 
-* The Carolina Coffee software sole functional responsibility is to allow a simply select and place orders experience. All data collected will solemnly be used for the setup and update processes. The software will be designed to make no assumptions based on user data when setting up an account. We do this to mitigate the risk of software analytical assumptions based on user data. 
+* The Carolina Coffee software sole functional responsibility is to allow a simply select and place orders experience. All data collected during the setup and update processes will be strictly used only for those purposes. The software will be designed to make no assumptions based on user data when setting up an account. We do this to mitigate the risk of software analytical assumptions based on user data. 
 
 Can your software by abused by some users to cause harm to other users? or to the public at large? How do you mitigate it?
 

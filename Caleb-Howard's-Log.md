@@ -25,6 +25,7 @@ Week of 11/7/2021
 
 Week of 10/31/2021
 
+Created the legal, ethical, and security wiki pages. Contributed in certain areas of each page, as well as authored the privacy policy of the application. 
 
 ***
 

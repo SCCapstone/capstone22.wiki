@@ -10,4 +10,5 @@
 
 **Can your users use your app to break the law? post copyright works on your webapp? steal information? etc.**
 
-- Two possibilities is identity theft and credit/debit card fraud when creating an account. 
+- Identity theft.
+- Credit/debit card fraud when creating your account.

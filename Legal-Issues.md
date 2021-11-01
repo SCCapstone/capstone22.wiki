@@ -11,4 +11,4 @@
 **Can your users use your app to break the law? post copyright works on your webapp? steal information? etc.**
 
 - Identity theft.
-- Credit/debit card fraud when creating your account.
+- Credit/debit card fraud.

@@ -8,6 +8,7 @@
 
 ------------------------
  **Week of 10/31/2021**
+- Worked on the Security part of the milestone. Listed possible dangers to our application and our protection plan on how to avoid them.
 
  **Week of 10/24/2021**
 - Worked on the Source Control milestone. Set up everything to be able to commit and push from Android Studio directly. Edited the README.md to fit the project better.

@@ -1,3 +1,19 @@
+10/31/2021
+
+Tried to look more into how the program should structure.
+
+10/24/2021
+
+Finished the IDE to github push, commit and branching proccess.
+
+10/17/2021
+
+Helped with view section, helped structured UML for our group.
+
+10/10/2021
+
+Helped update wikis and did the server part of the requirement.
+
 10/3/2021
 
 We updated our design and requirement for the project.

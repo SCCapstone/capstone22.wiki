@@ -7,6 +7,8 @@
 
  **Week of 11/7/2021**
 
+This week I researched a method on how to implement a "cart" activity for the users of the app to add a coffee "item" to their carts to purchase online.
+
 ------------------------
  **Week of 10/31/2021**
 

@@ -19,6 +19,7 @@ Week of 11/14/2021
 
 Week of 11/7/2021
 
+Researched certain code methods for implementing functionalities e.i. buttons, drop downs, user input etc., and collected design items to insert into the applications pages. 
 
 ***
 

@@ -5,6 +5,7 @@
  **Week of 11/14/2021**
 
  **Week of 11/7/2021**
+This week I searched the best ways for other coffee application format their apps to decide whats the best way for us to work on our project.
 
 ------------------------
  **Week of 10/31/2021**

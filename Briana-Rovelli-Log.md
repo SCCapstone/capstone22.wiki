@@ -5,7 +5,7 @@
  **Week of 11/14/2021**
 
  **Week of 11/7/2021**
-
+- Researched and studied more on Java and best practices to be able to start on the Java classes next week. Also studied up on the decorator pattern more and the best way to implement it for the project ordering system.
 ------------------------
  **Week of 10/31/2021**
 - Worked on the Security part of the milestone. Listed possible dangers to our application and our protection plan on how to avoid them.

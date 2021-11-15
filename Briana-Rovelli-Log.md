@@ -3,6 +3,7 @@
  **Week of 11/21/2021**
 
  **Week of 11/14/2021**
+- Worked on Drink classes for decorator design patterns and researched more on best practices for Java classes in Android Studio. Met with teammates to discuss further plans. 
 
  **Week of 11/7/2021**
 - Researched and studied more on Java and best practices to be able to start on the Java classes next week. Also studied up on the decorator pattern more and the best way to implement it for the project ordering system.

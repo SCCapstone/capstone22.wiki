@@ -5,6 +5,8 @@
 
  **Week of 11/14/2021**
 
+This week I created the login and register pages for our app on android studio. I also linked firebase to our program, so now our app is successfully linked with firebase and works. I coded in methods for the code to detect incorrect data, and more. So essentially, we have a working login/register/signout system linked with firebase. 
+
  **Week of 11/7/2021**
 
 This week I researched a method on how to implement a "cart" activity for the users of the app to add a coffee "item" to their carts to purchase online.

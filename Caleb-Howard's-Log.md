@@ -13,7 +13,7 @@ Week of 11/21/2021
 
 Week of 11/14/2021
 
-
+Pushed and structured all classes. Conduct mandatory meeting, reviewed and approved methods for implementation. Researched how to implement separate classes and replace traditional paradigm of class structuring vs using Android Studio recommend implementation.
 ***
 
 

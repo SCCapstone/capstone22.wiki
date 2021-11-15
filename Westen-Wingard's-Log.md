@@ -3,6 +3,7 @@
  **Week of 11/21/2021**
 
  **Week of 11/14/2021**
+This week we met up and conversed on how to connect the pages together and figuring out how to connect the classes/pages in order to work the app.
 
  **Week of 11/7/2021**
 This week I searched the best ways for other coffee application format their apps to decide whats the best way for us to work on our project.

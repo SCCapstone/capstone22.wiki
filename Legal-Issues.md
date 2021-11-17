@@ -6,7 +6,9 @@
 
 **Are there any intellectual property constraints placed by your client? or by the owner of some dataset you need to use? List them.**
 
-- There are no intellectual property constraints because we do not have a client and we are coding this app solely by ourselves with the assistance of Firebase.
+- Attached is the license to utilize the com.craftman.cardform.CardForm:
+
+https://www.apache.org/licenses/LICENSE-2.0
 
 **Can your users use your app to break the law? post copyright works on your webapp? steal information? etc.**
 

@@ -3,11 +3,11 @@
 
  **Week of 11/21/2021**
 
-This week I have created a functional login/register/forgot password/ email authentication/ and I finished setting up firebase for our project and began working on several pages for the app, such as profile page, main activity, register, login. More details of events have been put into the commit notes, clarifying all changes I have made and progress.
 
  **Week of 11/14/2021**
 
 This week I created the login and register pages for our app on android studio. I also linked firebase to our program, so now our app is successfully linked with firebase and works. I coded in methods for the code to detect incorrect data, and more. So essentially, we have a working login/register/signout system linked with firebase. 
+Update: I've created a lot of new things for our project, I have been committing and puttings comments all on commits to explain what ive changed/worked on. It's simply too much to elaborately detail here. To keep it short, I've now this week created a functional login/register/edit profile/ import profile data to pages from firebase, and more. 
 
  **Week of 11/7/2021**
 

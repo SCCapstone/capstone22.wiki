@@ -6,7 +6,7 @@ Week of 11/28/2021
 
 
 Week of 11/21/2021
-
+Refactored classes, conducted meeting and pushed updates. Created payment class and menu class. Working to link menu items to firebase from menu class. Pushed user license. Updated legal issues wiki.  
 
 ***
 

@@ -1,6 +1,7 @@
  **Week of 11/28/2021**
 
  **Week of 11/21/2021**
+This week I finished up my promotion and rewards pages on the andriod studio. Made edits to the reward and promotions java class as well.
 
  **Week of 11/14/2021**
 This week we met up and conversed on how to connect the pages together and figuring out how to connect the classes/pages in order to work the app.

@@ -1,6 +1,7 @@
 **Week of 11/28/2021**
 
  **Week of 11/21/2021**
+- Worked on Order pages and am still fixing them over the week. Meeting with teammates this week.
 
  **Week of 11/14/2021**
 - Worked on Drink classes for decorator design patterns and researched more on best practices for Java classes in Android Studio. Met with teammates to discuss further plans. 

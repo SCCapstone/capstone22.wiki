@@ -1,6 +1,8 @@
 
  **Week of 11/28/2021**
 
+This week I will be taking a break from any major updates to the app. Any update I push to GitHub will likely just be some minor layout / theme modifications to the code / pages I've already created up to this point. Everything will be documented in the GitHub commits. Currently I have modified the button designs on 1 page and added a scroll view inside a constraint layout page for just scrolling on the bottom portion of the page.
+
  **Week of 11/21/2021**
 
 I continued making many changes and new additions to the app. Everything I've done has been put into GitHub commit comments to keep track of what I've updated to the project for each commit. I've made a lot of the base functionality for the app in terms of collecting user data into the database, implemented our theme, created an app icon for the android home page, and many other misc things, as well as creating an in-app bottom navigation bar that is functional, and more.

@@ -1,4 +1,5 @@
  **Week of 11/28/2021**
+This week I did some final touches on two of my pages on andriod studio and planning when to create video for final submission.
 
  **Week of 11/21/2021**
 This week I finished up my promotion and rewards pages on the andriod studio. Made edits to the reward and promotions java class as well.

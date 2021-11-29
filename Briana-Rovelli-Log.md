@@ -1,4 +1,5 @@
 **Week of 11/28/2021**
+- Worked on Menu XMLs, finished all Drink-related java classes and are implementing them for use in the XML and adding final touches.
 
  **Week of 11/21/2021**
 - Worked on Order pages and am still fixing them over the week. Meeting with teammates this week.

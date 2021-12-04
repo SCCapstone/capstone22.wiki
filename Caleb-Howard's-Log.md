@@ -1,6 +1,7 @@
 
 Week of 11/28/2021
 
+Made adjustments to multiple classes, closed issues, updated apk draft, contributed to drafting PoC video, drafted and contributed to final presentation slides, updated all issues with relative actions, and pushed insider instructions for assisting application user interaction.
 
 ***
 

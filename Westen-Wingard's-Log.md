@@ -1,4 +1,15 @@
- **Week of 11/28/2021**
+**Week of 2//2022**
+
+------------------------
+**Week of 1/30/2022**
+
+**Week of 1/23/2022**
+
+**Week of 1/16/2022** 
+This week we went over what needs to be done by the end of the month and planning how we will work each milestone as a team.
+------------------------
+
+**Week of 11/28/2021**
 This week I did some final touches on two of my pages on andriod studio and planning when to create video for final submission.
 
  **Week of 11/21/2021**

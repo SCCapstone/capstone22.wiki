@@ -1,3 +1,19 @@
+**Week of 2/27/2022**
+
+This week
+
+**Week of 2/20/2022**
+
+This week
+
+**Week of 2/13/2022**
+
+This week
+
+**Week of 2/06/2022**
+
+This week
+
 **Week of 1/30/2022**
 
 This week

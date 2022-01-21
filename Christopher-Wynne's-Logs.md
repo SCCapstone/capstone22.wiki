@@ -27,6 +27,8 @@ This week
 This week
 
 
+---------------------------------------------------------
+
  **Week of 11/28/2021**
 
 This week I will be taking a break from any major updates to the app. Any update I push to GitHub will likely just be some minor layout / theme modifications to the code / pages I've already created up to this point. Everything will be documented in the GitHub commits. Currently I have modified the button designs on 1 page and added a scroll view inside a constraint layout page for just scrolling on the bottom portion of the page.

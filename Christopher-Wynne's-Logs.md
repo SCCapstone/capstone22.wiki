@@ -20,11 +20,11 @@ This week
 
 **Week of 1/23/2022**
 
-This week
+This week I got together with my team, and I helped implement some security rules for firebase, helped resolve a few bugs on our menu pages and added some navigation buttons to a few pages for better user experience. 
 
 **Week of 1/16/2022**
 
-This week
+This week nothing worthy of mentioning happened.
 
 
 ---------------------------------------------------------

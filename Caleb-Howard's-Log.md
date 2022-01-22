@@ -1,50 +1,14 @@
 ***
 
-Week of 1/22/22
+Week of 1/23/22
 
 Collaborated and assisted in improving user interaction within the application. Linking order cart page to payment, design on customer support, researched how to remove a user from the application.
 
 ***
 
-Week of 1/15/22
+Week of 1/16/22
 
-Conducted mandatory meeting to reassign and catch up on current app progress.
- 
-***
-
-Week of 1/08/22
-
-Conducted mandatory meeting to and provided resolution to utilizing new updates related the Android Studio.
- 
-***
-
-Week of 1/01/22
-
-Configured Android Studio and researched new objectives for the EOM milestone.
-
-***
-
-Week of 12/25/21
-
-Nothing new implemented during this week.
-
-***
-
-Week of 12/18/21
-
-Nothing new implemented during this week.
-
-***
-
-Week of 12/11/21
-
-Continued to research how to implement behavioral testing.
-
-***
-
-Week of 12/04/21
-
-Researched how to fix bugs related to linking pages to different in app activities.
+Conducted mandatory meeting to reassign and catch up on current app progress. 
 
 ***
 

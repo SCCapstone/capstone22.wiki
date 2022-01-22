@@ -1,5 +1,21 @@
 ***
 
+Week of 2/20/22
+
+***
+
+Week of 2/13/22
+
+***
+
+Week of 2/06/22
+
+***
+
+Week of 1/30/22
+
+***
+
 Week of 1/23/22
 
 Collaborated and assisted in improving user interaction within the application. Linking order cart page to payment, design on customer support, researched how to remove a user from the application.

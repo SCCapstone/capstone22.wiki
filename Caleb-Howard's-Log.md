@@ -26,11 +26,13 @@ Configured Android Studio and researched new objectives for the EOM milestone.
 
 Week of 12/25/21
 
-
+Nothing new implemented during this week.
 
 ***
 
 Week of 12/18/21
+
+Nothing new implemented during this week.
 
 ***
 

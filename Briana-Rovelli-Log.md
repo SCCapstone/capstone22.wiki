@@ -1,3 +1,10 @@
+**Week of 1/23/2022**
+- Worked on fixing the display of the cart in the application. Continued work on making the cart better for user experience.
+
+**Week of 1/16/2022**
+- Met with the team again, discussed what needed to be completed for the next deadline. 
+
+------------------------
 **Week of 11/28/2021**
 - Worked on Menu XMLs, finished all Drink-related java classes and are implementing them for use in the XML and adding final touches.
 

@@ -4,6 +4,7 @@
 **Week of 1/30/2022**
 
 **Week of 1/23/2022**
+This week I helped with whats the best way to implement the rewards counter that will go up depending on what you purchase etc.
 
 **Week of 1/16/2022** 
 This week we went over what needs to be done by the end of the month and planning how we will work each milestone as a team.

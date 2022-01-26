@@ -16,7 +16,7 @@ This week
 
 **Week of 1/30/2022**
 
-This week
+This week I implemented and designed a new Payment method system for our app linking to firebase, and I reworked many pages relating to this area of payments and more.
 
 **Week of 1/23/2022**
 

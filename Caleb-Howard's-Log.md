@@ -14,6 +14,8 @@ Week of 2/06/22
 
 Week of 1/30/22
 
+Assisted in necessary changes regarding certain classes and design. Focused primarily on researching and utilizing Espresso UI. 
+ 
 ***
 
 Week of 1/23/22

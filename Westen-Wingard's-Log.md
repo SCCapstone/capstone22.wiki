@@ -2,6 +2,7 @@
 
 ------------------------
 **Week of 1/30/2022**
+Collaborated and discussed what we need to do for the history page to connect to firebase.
 
 **Week of 1/23/2022**
 This week I helped with whats the best way to implement the rewards counter that will go up depending on what you purchase etc.

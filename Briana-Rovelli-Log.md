@@ -1,3 +1,6 @@
+**Week of 1/30/2022**
+- Added the ability to remove drinks from the cart. Added features to customize the drink with add-ons that can be set in the database. Cart now displays all add-ons added to a drink in the review order. Order is then submitted to the database when submitted.
+
 **Week of 1/23/2022**
 - Worked on fixing the display of the cart in the application. Continued work on making the cart better for user experience.
 

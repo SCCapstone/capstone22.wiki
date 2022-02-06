@@ -10,6 +10,8 @@ Week of 2/13/22
 
 Week of 2/06/22
 
+Published Beta issues, assigned roles and conducted research on in house messaging campaigning. 
+
 ***
 
 Week of 1/30/22

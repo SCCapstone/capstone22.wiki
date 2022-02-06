@@ -12,7 +12,7 @@ This week
 
 **Week of 2/06/2022**
 
-This week
+This week I tried looking into fixing and doing our espresso beta testing, but I personally had no luck solving that issue.
 
 **Week of 1/30/2022**
 

@@ -1,4 +1,5 @@
-**Week of 2//2022**
+**Week of 2/6/2022**
+Talked with chris about implementing a bar system in order to show the 4 invisible bars and each order you'll receive a bar and when you get 4 you can redeem rewards.
 
 ------------------------
 **Week of 1/30/2022**

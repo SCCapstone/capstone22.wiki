@@ -8,7 +8,7 @@ This week
 
 **Week of 2/13/2022**
 
-This week
+This week I spent time trying to figure out how to read/write data from firebase to create an increment system for app rewards after each purchase. Currently trying to figure out how to read the existing data and edit/increment it is causing issues that I have not solved yet.
 
 **Week of 2/06/2022**
 

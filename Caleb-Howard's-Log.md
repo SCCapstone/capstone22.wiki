@@ -6,6 +6,8 @@ Week of 2/20/22
 
 Week of 2/13/22
 
+Conducted a mandatory meeting to touch base on role assignment for implementing features. Researched in app messaging. 
+
 ***
 
 Week of 2/06/22

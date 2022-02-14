@@ -1,3 +1,6 @@
+**Week of 2/13/2022**
+- Reviewed code and brainstorms ideas for other needed updates before the next deadline.
+
 **Week of 2/6/2022**
 - Met with group to discuss future implementations and plans for the future.
 

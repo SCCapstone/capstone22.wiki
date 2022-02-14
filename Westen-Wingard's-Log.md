@@ -1,3 +1,7 @@
+**Week of 2/13/2022**
+Conducted meeting to discuss what needs to be completed for beta. Created a way to improvise the rewards system by simplifying the system.
+
+------------------------
 **Week of 2/6/2022**
 Talked with chris about implementing a bar system in order to show the 4 invisible bars and each order you'll receive a bar and when you get 4 you can redeem rewards.
 

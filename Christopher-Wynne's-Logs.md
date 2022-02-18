@@ -4,7 +4,7 @@ This week
 
 **Week of 2/20/2022**
 
-This week
+This week I added a checks systems to check if expiration date is valid, polished payment method pages 1 & 2, and made a few touch ups and fixed a current issue with pages not working on bottom nav bar.
 
 **Week of 2/13/2022**
 

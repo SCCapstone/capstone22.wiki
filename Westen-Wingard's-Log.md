@@ -1,3 +1,7 @@
+**Week of 2/20/2022**
+Pushed most recent update, researching and fixing our system and how to connect the two to firebase and to save the information to firebase. Big update coming next week for our beta.
+
+------------------------
 **Week of 2/13/2022**
 Conducted meeting to discuss what needs to be completed for beta. Created a way to improvise the rewards system by simplifying the system.
 

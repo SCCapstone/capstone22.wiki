@@ -2,6 +2,8 @@
 
 Week of 2/20/22
 
+Started implementing messaging.
+
 ***
 
 Week of 2/13/22

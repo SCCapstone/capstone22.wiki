@@ -1,6 +1,6 @@
 **Week of 2/27/2022**
 
-This week
+This week I looked into a bug with the user not being created in firebase and figured out why and corrected the issue.
 
 **Week of 2/20/2022**
 

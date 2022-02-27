@@ -1,6 +1,6 @@
 **Week of 2/27/2022**
 
-This week I looked into a bug with the user not being created in firebase and figured out why and corrected the issue.
+This week I looked into a bug with the user not being created in firebase and figured out why and corrected the issue. made some user interface edits, changed the main activity page, and Added account settings to prompt new users to finish setting up their account on the main page so they dont forget.
 
 **Week of 2/20/2022**
 

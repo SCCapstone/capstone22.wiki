@@ -1,3 +1,10 @@
+
+***
+
+Week of 2/27/22
+
+Conducted mandatory meeting and concluded with colleagues to close issues that have been resolved. I have also completed the promotional inbox which is linked to firebase console. Made adjustments to some classes and debugged multiple portions of the apps functionality. 
+
 ***
 
 Week of 2/20/22

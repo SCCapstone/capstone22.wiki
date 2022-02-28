@@ -1,3 +1,9 @@
+**Week of 2/27/2022**
+- Finished the Order History page and met with group to finish everything needed for the deadline this week.
+
+**Week of 2/20/2022**
+- Worked on Order History and fixed some bugs on the menu and review order pages.
+
 **Week of 2/13/2022**
 - Reviewed code and brainstorms ideas for other needed updates before the next deadline.
 

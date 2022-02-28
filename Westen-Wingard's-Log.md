@@ -1,4 +1,4 @@
-**Week of 2/27/2022*
+**Week of 2/27/2022**
 This week we closed many open issues and left with two open issues before beta release. Tested user data saving with card and research possible packages we could use for our rewards system.
 
 **Week of 2/20/2022**

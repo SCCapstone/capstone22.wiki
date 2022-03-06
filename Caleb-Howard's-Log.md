@@ -1,3 +1,8 @@
+***
+
+Week of 3/07/22
+
+Reviewed issues for bugs within application to implement fixtures. Pushed updates to team. 
 
 ***
 

@@ -1,5 +1,9 @@
 **Week of 2/27/2022**
 
+This week I took a break and did not do much. I looked into and brainstormed ideas on how to implement an increment system but currently have not successfully done it out yet in code.
+
+**Week of 2/27/2022**
+
 This week I looked into a bug with the user not being created in firebase and figured out why and corrected the issue. made some user interface edits, changed the main activity page, and Added account settings to prompt new users to finish setting up their account on the main page so they dont forget. Also made some changes to the History page and was working on reading data from the firebase to display on the page. added ability for users to choose which payment method to use when buying coffee, and saves to firebase, and displays in history page. more detailed notes of my work can be found on github commit notes for this week.
 
 **Week of 2/20/2022**

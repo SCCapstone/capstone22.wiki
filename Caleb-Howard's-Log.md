@@ -1,14 +1,20 @@
 ***
 
+Week of 3/13/22
+
+Moved issues from the Beta release to the RC1 release issues, reviewed and updated team on new objectives.
+
+***
+
 Week of 3/07/22
 
-Reviewed issues for bugs within application to implement fixtures. Pushed updates to team. 
+Reviewed issues for bugs within application to implement fixtures. Pushed updates to team.
 
 ***
 
 Week of 2/27/22
 
-Conducted mandatory meeting and concluded with colleagues to close issues that have been resolved. I have also completed the promotional inbox which is linked to firebase console. Made adjustments to some classes and debugged multiple portions of the apps functionality. 
+Conducted mandatory meeting and concluded with colleagues to close issues that have been resolved. I have also completed the promotional inbox which is linked to firebase console. Made adjustments to some classes and debugged multiple portions of the apps functionality. Published apk for this milestone.
 
 ***
 

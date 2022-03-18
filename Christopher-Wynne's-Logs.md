@@ -6,6 +6,8 @@ This week I implemented a working reward system using increments, and other vari
 
 Spring Break Week.
 
+---------------------------------------------------------
+
 **Week of 2/27/2022**
 
 This week I took a break and did not do much. I looked into and brainstormed ideas on how to implement an increment system but currently have not successfully done it out yet in code.
@@ -25,6 +27,8 @@ This week I spent time trying to figure out how to read/write data from firebase
 **Week of 2/06/2022**
 
 This week I tried looking into fixing and doing our espresso beta testing, but I personally had no luck solving that issue.
+
+---------------------------------------------------------
 
 **Week of 1/30/2022**
 

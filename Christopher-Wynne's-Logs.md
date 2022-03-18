@@ -1,3 +1,7 @@
+**Week of 3/20/2022**
+
+This week I implemented a working reward system using increments, and other various changes to the app. More detailed list is on the GitHub commit notes.
+
 **Week of 3/13/2022**
 
 Spring Break Week.

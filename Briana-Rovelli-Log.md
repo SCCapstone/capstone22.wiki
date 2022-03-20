@@ -1,3 +1,12 @@
+**Week of 3/20/2022**
+- Met with the group to discuss upcoming deadlines and future development.
+
+**Week of 3/13/2022**
+- Worked on bug fixes for the cart page.
+
+**Week of 3/6/2022**
+- Worked on bug fixes for the order page.
+
 **Week of 2/27/2022**
 - Finished the Order History page and met with group to finish everything needed for the deadline this week.
 

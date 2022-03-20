@@ -1,3 +1,6 @@
+**Week of 3/20/2022**
+Meet with group and went over issues and upcoming releases for the app. Discussed how we could possible edit or improve what we already have done.
+
 **Week of 3/13/2022**
 Spring break!
 

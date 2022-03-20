@@ -1,5 +1,11 @@
 ***
 
+Week of 3/20/22
+
+Conducted mandatory meeting, and discussed this milestones objectives. 
+
+***
+
 Week of 3/13/22
 
 Moved issues from the Beta release to the RC1 release issues, reviewed and updated team on new objectives.

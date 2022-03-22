@@ -2,7 +2,7 @@
 
 Week of 3/20/22
 
-Conducted mandatory meeting, and discussed this milestones objectives. 
+Conducted mandatory meeting, and discussed this milestones objectives. Drafted nutritional data for implementation. 
 
 ***
 

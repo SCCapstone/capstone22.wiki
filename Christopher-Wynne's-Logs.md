@@ -1,4 +1,4 @@
-**Week of 3/20/2022**
+**Week of 3/27/2022**
 
 This week I spent time looking into how to modify values from firebase by trying to declare a variable read from firebase so i can modify it.
 

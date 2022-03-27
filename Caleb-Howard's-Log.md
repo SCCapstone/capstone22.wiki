@@ -2,6 +2,12 @@
 
 Week of 3/20/22
 
+Researched possible solutions to debug the rewards system.
+
+***
+
+Week of 3/20/22
+
 Conducted mandatory meeting, and discussed this milestones objectives. Drafted nutritional data for implementation. 
 
 ***

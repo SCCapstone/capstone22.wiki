@@ -1,4 +1,7 @@
 **Week of 3/20/2022**
+Spoke with Chris and Caleb on how to make relation show up in firebase for the rewards. Was able to assign rewards to account but still fixing bugs to resolve. RC1 upcoming following week.
+
+**Week of 3/20/2022**
 Meet with group and went over issues and upcoming releases for the app. Discussed how we could possible edit or improve what we already have done.
 
 **Week of 3/13/2022**

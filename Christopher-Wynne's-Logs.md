@@ -1,3 +1,9 @@
+**Week of 4/3/2022**
+
+This week I did not spend much time on the project because I was involved in a car accident and did not have time this week.
+
+---------------------------------------------------------
+
 **Week of 3/27/2022**
 
 This week I spent time looking into how to modify values from firebase by trying to declare a variable read from firebase so i can modify it.

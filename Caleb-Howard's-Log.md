@@ -1,5 +1,17 @@
 ***
 
+Week of 4/4/22
+
+Consulted with team members, closed remaining issues #56 by implementing rewards method.
+
+***
+
+Week of 3/27/22
+
+Researched solutions for rewards. 
+
+***
+
 Week of 3/20/22
 
 Researched possible solutions to debug the rewards system.

@@ -1,6 +1,6 @@
 **Week of 4/3/2022**
 
-This week I did not spend much time on the project because I was involved in a car accident and did not have time this week.
+This week I did not spend much time on the project because I was involved in a car accident and did not have time this week. I did help fix the user rewards bug we were having. I believe the bug is now fixed.
 
 ---------------------------------------------------------
 

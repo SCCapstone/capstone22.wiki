@@ -1,3 +1,9 @@
+**Week of 4/3/2022**
+- Finished all bug issues on the cart page. Implemented the nutrition page button and pages.
+
+**Week of 3/27/2022**
+- Worked on bug fixes for the cart.
+
 **Week of 3/20/2022**
 - Met with the group to discuss upcoming deadlines and future development.
 

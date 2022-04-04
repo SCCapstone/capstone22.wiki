@@ -2,7 +2,7 @@
 
 Week of 4/4/22
 
-Consulted with team members, closed remaining issues #56 by implementing rewards method.
+Consulted with team members, closed remaining issues #56 by implementing rewards method. 
 
 ***
 

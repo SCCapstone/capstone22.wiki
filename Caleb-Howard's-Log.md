@@ -1,5 +1,11 @@
 ***
 
+Week of 4/10/22
+
+Closed issues related to Quality Assurance, assisted in debugging, collaborated to complete next weeks milestone. 
+
+***
+
 Week of 4/4/22
 
 Consulted with team members, closed remaining issues #56 by implementing rewards method. 

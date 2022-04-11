@@ -1,3 +1,6 @@
+**Week of 4/10/2022**
+Closed issue 102 and tested the colatech android studio. Added issues for their team to fix
+
 **Week of 4/3/2022**
 Closed issue 56 helped write nutritional facts for drinks. All issues closed now.
 

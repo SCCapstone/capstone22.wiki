@@ -1,3 +1,7 @@
+**Week of 4/17/2022**
+
+This week I spent time going over the other teams app and listing issues i ran into, and i also double checked and went through our apps issues/bugs.
+
 **Week of 4/10/2022**
 
 This week I fixed numerous bugs/issues related to the code, and left feedback on the other groups app for issues they had.

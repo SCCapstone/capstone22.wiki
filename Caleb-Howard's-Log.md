@@ -1,3 +1,10 @@
+
+***
+
+Week of 4/17/22
+
+Conducted weekly meeting to touch base on this weeks goals. Assisted in bug closure, debugging, labelling, responses and milestone assignment.
+
 ***
 
 Week of 4/10/22

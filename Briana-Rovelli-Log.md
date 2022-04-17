@@ -1,3 +1,9 @@
+**Week of 4/17/2022**
+- Fixed bugs on the order page as noticed by the quality assurance team. Met with the group to finish details for the due date. Finished reviewing the other team's application for bugs.
+
+**Week of 4/10/2022**
+- Started reviewing the other team's application for bugs.
+
 **Week of 4/3/2022**
 - Finished all bug issues on the cart page. Implemented the nutrition page button and pages.
 

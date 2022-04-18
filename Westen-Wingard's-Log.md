@@ -1,5 +1,8 @@
+**Week of 4/17/2022**
+Met with group and went over all closed issues for our project. Reviewed all of our issues we assigned for ColaTech and concluded our testing on ColaTech.
+
 **Week of 4/10/2022**
-Closed issue 102 and tested the colatech android studio. Added issues for their team to fix
+Closed issue 102 and tested the ColaTech android studio. Added issues for their team to fix
 
 **Week of 4/3/2022**
 Closed issue 56 helped write nutritional facts for drinks. All issues closed now.

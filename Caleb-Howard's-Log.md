@@ -1,6 +1,12 @@
 
 ***
 
+Week of 4/24/22
+
+Created website to host Carolina Coffee, updated all requirements for this milestone, conduct mandatory meeting to discuss plans, conducted quality assurance on issues closed.
+
+***
+
 Week of 4/17/22
 
 Conducted weekly meeting to touch base on this weeks goals. Assisted in bug closure, debugging, labelling, responses and milestone assignment.

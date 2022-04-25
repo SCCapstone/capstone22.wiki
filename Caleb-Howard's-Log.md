@@ -1,9 +1,9 @@
 
 ***
 
-Week of 4/24/22
+Week of 4/27/22
 
-Created website to host Carolina Coffee, updated all requirements for this milestone, conduct mandatory meeting to discuss plans, conducted quality assurance on issues closed.
+Created website to host Carolina Coffee, updated all requirements for this milestone, conduct mandatory meeting to discuss plans, conducted quality assurance on issues closed. Debugged and assisted in APK release. 
 
 ***
 

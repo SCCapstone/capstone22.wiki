@@ -1,3 +1,6 @@
+**Week of 4/25/2022**
+Created our website and recorded our final demo video.
+
 **Week of 4/17/2022**
 Met with group and went over all closed issues for our project. Reviewed all of our issues we assigned for ColaTech and concluded our testing on ColaTech.
 

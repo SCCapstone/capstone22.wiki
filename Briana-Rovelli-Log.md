@@ -1,3 +1,6 @@
+**Week of 4/25/2022**
+- Fixed bugs on the order history page. Worked on the website. Worked on the final demo video with the group. Worked on the final release with the group.
+
 **Week of 4/17/2022**
 - Fixed bugs on the order page as noticed by the quality assurance team. Met with the group to finish details for the due date. Finished reviewing the other team's application for bugs.
 
